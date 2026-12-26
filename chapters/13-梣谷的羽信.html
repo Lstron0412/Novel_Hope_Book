@@ -1,0 +1,337 @@
+<!DOCTYPE HTML>
+<html lang="zh-Hant" class="rust" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>第十三章、梣谷的羽信 - 希望</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="以艾澤拉斯與泰達希爾為背景的長篇奇幻小說《希望》">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="../highlight.css">
+        <link rel="stylesheet" href="../tomorrow-night.css">
+        <link rel="stylesheet" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "../";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "ayu" : "rust";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="../簡介.html">簡介</a></li><li class="chapter-item expanded affix "><li class="part-title">第一部：泰達希爾的暗影</li><li class="chapter-item expanded "><a href="../chapters/00-序章.html">序章</a></li><li class="chapter-item expanded "><a href="../chapters/01-深夜來信.html">第一章、深夜來信</a></li><li class="chapter-item expanded "><a href="../chapters/02-走出幽影谷.html">第二章、走出幽影谷</a></li><li class="chapter-item expanded "><a href="../chapters/03-多蘭納爾的裂痕.html">第三章、多蘭納爾的裂痕</a></li><li class="chapter-item expanded "><a href="../chapters/04-星風村的餘燼.html">第四章、星風村的餘燼</a></li><li class="chapter-item expanded "><a href="../interludes/幕間01-月井邊的餘燼.html">幕間：月井邊的餘燼</a></li><li class="chapter-item expanded "><a href="../chapters/05-脊骨堡的暗影.html">第五章、脊骨堡的暗影</a></li><li class="chapter-item expanded "><a href="../chapters/06-暗影伏擊與入夢.html">第六章、暗影伏擊與入夢</a></li><li class="chapter-item expanded "><a href="../chapters/07-夢魘與獠牙.html">第七章、夢魘與獠牙</a></li><li class="chapter-item expanded "><a href="../interludes/幕間02-塵泥灣的白花.html">幕間：塵泥灣的白花</a></li><li class="chapter-item expanded "><a href="../chapters/08-達納蘇斯的暗流.html">第八章、達納蘇斯的暗流</a></li><li class="chapter-item expanded "><a href="../chapters/09-風起賽拉摩.html">第九章、風起賽拉摩</a></li><li class="chapter-item expanded "><a href="../interludes/幕間03-焦土與金星.html">幕間：焦土與金星</a></li><li class="chapter-item expanded affix "><li class="part-title">第二部：塵泥與暗潮</li><li class="chapter-item expanded "><a href="../chapters/10-迷霧長橋.html">第十章、迷霧長橋</a></li><li class="chapter-item expanded "><a href="../chapters/11-亞米薩蘭的吊墜.html">第十一章、亞米薩蘭的吊墜</a></li><li class="chapter-item expanded "><a href="../chapters/12-古樹與巨劍.html">第十二章、古樹與巨劍</a></li><li class="chapter-item expanded "><a href="../chapters/13-梣谷的羽信.html" class="active">第十三章、梣谷的羽信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間04-木鳥與碎骨.html">幕間：木鳥與碎骨</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">希望</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="第十三章梣谷的羽信"><a class="header" href="#第十三章梣谷的羽信">第十三章、梣谷的羽信</a></h1>
+<p>梣谷的清晨，是從一陣帶著松針甜香的微涼山霧裡醒來的。</p>
+<p>三人一豹在林間草坡露宿了一夜，天色剛泛起魚肚白，便沿著落滿紫紅枯葉的林蔭古道繼續南行。半個時辰後，一片建在林道交匯高地上的精靈木石哨塔出現在視線前方——這便是扼守黑海岸與梣谷西北交界的<strong>邁斯特拉崗哨</strong>。</p>
+<p>哨站門樓的巡防哨兵驗過李斯特所持的月神殿銀紋手令，臉色頓時凝重起來，立刻引著他們走進木構的指揮棚。李斯特將那本邊角焦黑的**〈暮光古籍〉**與自己在岩壁下連夜寫就的〈主宰之劍〉營地簡報一併封進防水皮筒，叮囑哨站軍官即刻派出最快的一對角鷹獸，一份送往黑海岸古樹之林呈交知識古樹安努，另一份送回奧伯丁轉交桑德里斯與巴瑞薩斯學者。</p>
+<p>就在角鷹獸拍打雙翼衝入高空雲層的當口，一陣沉穩厚重的金屬甲葉摩擦聲，突兀地從營地左側的傷兵木棚裡傳了出來。</p>
+<p>「那是……什麼人？」</p>
+<p>站在門檻邊的費秋微微睜大了碧綠的眼睛，連肩膀上剛換過藥布的傷處都忘了疼，忍不住往前探了半步。連向來面無表情的哈特，目光也不由自主停在了那道從木棚裡走出來的身影上，手邊的夜刃豹凱拉輕輕嗅了嗅空氣裡陌生的鋼鐵與溫潤氣息，卻沒有發出半點警戒的低吼。</p>
+<p>走過來的並不是夜精靈。</p>
+<p>那是一名身形寬厚結實、留著修剪整齊淺褐短鬚的中年<strong>人類</strong>男子。他身上穿著一套已經歷經無數次擦洗修補、肩甲邊緣留著陳年刀痕的銀白鋼製板甲，身後披著一件洗得發白的舊式洛丹倫風格長斗篷，腰側懸著一柄厚重沉實的雙手鋼頭戰錘。</p>
+<p>「這位是駐守在邁斯特拉崗哨的盟友，<strong>『淨化者』德爾格倫</strong>。」哨站軍官語氣裡帶著顯而易見的敬重，側身替雙方引見，「四年前海加爾山大戰結束後，德爾格倫閣下沒有隨人類遠征軍回東岸，而是自願留在梣谷北界，幫我們一起清剿黑海岸滲進來的惡魔與暗灘邪教徒。」</p>
+<p>德爾格倫停下腳步，將右拳輕輕抵在左胸甲片上，向李斯特行了一個標準的人類騎士禮。他那雙灰藍色的眼睛沉靜而溫和，掃過李斯特纏著月葉麻布、仍隱隱滲出一絲血漬的左小臂，以及費秋肩頭破開一道口子的皮甲，微微點了點頭：</p>
+<p>「願聖光庇佑你們，北邊來的朋友。看你們身上的焦痕與煙塵，剛在黑海岸南端和那些躲在陰影裡的邪教徒交過手吧？」</p>
+<p>「在〈主宰之劍〉撞破了一座營地。」李斯特右手撫胸回禮，語氣平穩，「多謝閣下這些年替梣谷北線分擔防務。」</p>
+<p>「惡魔和邪教不分種族，只要這片樹林裡還有人需要擋在前面，我在哪裡揮錘都一樣。」德爾格倫笑了笑，目光柔和地轉向正一臉新奇盯著自己肩甲與大戰錘打量的白髮少女，「小姑娘，妳右肩的皮甲裂口還沾著暗影餘氣，單靠草藥敷，這兩天趕路會疼得睡不著覺。介意我替你們兩位清一清傷口裡的濁氣嗎？」</p>
+<p>費秋愣了一下，下意識看了一眼李斯特；見中尉微微頷首，她這才有些拘謹又掩不住好奇地湊上前兩步：「你……你就是傳說裡的人類聖騎士嗎？那種會發金色光的？」</p>
+<p>德爾格倫哈哈一笑，沒有半點大人物的架子，只將寬厚佈滿老繭的雙手輕輕懸在費秋右肩與李斯特左小臂上方半寸，閉上眼低聲默念了一句簡短的祈詞。</p>
+<p>沒有星光月華的清冷微涼，也沒有奧術法陣的尖銳嗡鳴。一團宛如冬日午後曬過太陽的厚棉布般溫暖、純淨、厚實的<strong>淡金色聖光</strong>，順著人類騎士的掌心無聲流淌了出來。</p>
+<p>費秋忍不住輕輕「哇」了一聲。</p>
+<p>那道暖意一浸入肩頭裂口，原本像針扎似的暗影刺痛頓時消散無蹤，翻開的血肉雖仍留著結痂與淺痕，卻已不再發燙紅腫；連李斯特左臂裡那道自亞米薩蘭留下的邪能焦裂，也在溫厚聖光的撫慰下徹底褪去了深層淤腫，只剩下新肉癒合時的微微發癢。</p>
+<p>「好暖和……一點都不像我想像中那種拿著大鐵錘到處敲人的兇大叔。」費秋轉動了一下總算不再拉扯作痛的右肩，眉眼彎彎地朝德爾格倫道了聲謝，「謝謝你，德爾格倫先生！」</p>
+<p>「等你們走到東岸賽拉摩，見過那些每天在碼頭和沼澤裡跟海盜、食人魔拚命的人類護衛，就不會覺得聖騎士都像我這把老骨頭一樣溫和了。」德爾格倫爽朗地收起雙手，拍了拍腰間的沉重戰錘，眼神卻認真了幾分，「往南走過阿斯特蘭納之後，林子外頭就是戰歌氏族和部落巡騎的地盤了。願聖光與伊露恩一同照亮你們的南行之路。」</p>
+<p>告別了邁斯特拉崗哨，三人一豹踏著漸漸散開的林間晨光繼續往東南深入梣谷。</p>
+<p>走出不到半里，費秋還是忍不住回頭張望了一眼，低聲對身旁的哈特嘀咕：「原來人類長那樣啊……長得矮壯矮壯的，可手上的金光暖得像剛烤好的麵包。我曾祖母以前是不是也有那麼一雙灰藍色的眼睛？」</p>
+<p>哈特安靜地看了她一眼，語氣平淡卻透著一絲不易察覺的認真：「如果真往南走，妳早晚會親眼看見人類自己的城鎮是什麼模樣。」</p>
+<hr />
+<p>午後時分，梣谷高聳遮天的紫翠林冠忽然在前方開闊起來。</p>
+<p>一座清澈如鏡的幽藍大湖靜靜嵌在古老松林的懷抱之中。湖心處一座修長的綠蔭小島上，幾座以潔白原木與紫瓦築成的精靈樓閣透過水波倒映出寧靜的輪廓，東西兩端各以一道優雅的拱形木橋與林岸相連——這便是梣谷中部的哨兵樞紐，<strong>阿斯特蘭納</strong>。</p>
+<p>然而當三人一豹踏上西側木橋入鎮時，李斯特的腳步卻在橋頭一截長滿青苔的斷裂矮石牆邊極輕地停頓了半息。</p>
+<p>在兩名年輕學徒眼裡，那不過是一堵普通的舊園牆；但在李斯特眼底，石牆缺口處那幾道深達三寸、邊緣至今仍帶著焦黑斜劈紋路的斧痕，卻清晰得宛如昨天才剛刻上去一般。四年前，就是沿著這條湖岸與東邊的樹林，燃燒軍團的先鋒與狂暴的戰歌獸人一路殺進了阿斯特蘭納，他當時帶著一隊殘缺的哨兵死守北側石橋整整兩晝夜，直到最後一壺箭矢射空才奉命隨大部隊撤往海加爾山。</p>
+<p>如今斷牆縫裡已經長出了細嫩的紫葉苔與小野花，湖畔也有巡邏歸來的年輕哨兵正在笑著交班，但空氣裡彷彿還沉著一絲只有活過那場大戰的人才能聞見的舊煙塵。</p>
+<p>穿過湖心廣場，三人一豹直奔鎮中最高的那座木構哨兵瞭望台。</p>
+<p>值勤的女哨兵軍官接過李斯特遞來的月神殿銀紋手令核驗後，眼底頓時閃過一絲瞭然，連忙轉身從信架最上層取下一只以銀灰色貓頭鷹羽封口、貼著多蘭納爾火漆的細長信筒，雙手遞了過來：</p>
+<p>「您就是李斯特·影歌中尉吧？泰達希爾昨天傍晚剛派角鷹獸加急送來這封密信，發信人交代過——只要持月神殿銀牌南下過境的小隊經過阿斯特蘭納，務必親手交給您。」</p>
+<p>李斯特接過信筒，指腹挑開火漆抽出裡頭疊得整整齊齊的羊皮信紙。</p>
+<p>紙面上是一手極其工整、筆鋒微斜卻收筆俐落的字跡——正是<strong>維拉·山步</strong>的親筆羽信。費秋立刻墊起腳尖湊到旁邊，連哈特也忍不住向前邁了半步，兩名學徒屏住呼吸，目光隨著李斯特低沉平穩的唸讀一行行往下滑去：</p>
+<blockquote>
+<p><em>李斯特中尉鈞鑒：</em></p>
+<p><em>承高階女祭司調令，我率兩支月之哨兵中隊於當日午後會合科瑞薩斯大人與熊皮長老，已攻破脊骨堡外圍濃霧防線並搗毀谷底裂隙石壇。老木匠瑟隆的孫兒<strong>連恩</strong>與鐵匠之女<strong>妮拉</strong>現已救出，正在多蘭納爾月井營地休養。</em></p>
+<p><em>然陣樁早被拔動、裂隙失衡躁動，熊怪薩滿在我部破霧前已倉促提前行祭。三名遭擄村民之中，年輕獵戶<strong>塔爾</strong>未能撐到哨兵突入，已於祭壇邊殞命；連恩左腕亦遭邪火烙下一道難以抹去的焦疤。此節實情，請中尉自行斟酌是否告知學徒。</em></p>
+<p><em>班奈希爾獸穴外圍現已由月神殿哨兵全面接防，暫時無虞。然達納蘇斯方面暗流陡緊：前日起，范達爾大德魯伊下令封鎖塞納里奧區北側露台，禁止外人接近，且有多批來歷不明的暗色礦石與晨光麥木匣自偏門運入。島上明暗兩線漸成水火，我與科瑞薩斯大人人手吃緊；依高階女祭司臨行手諭，黑海岸薩特源頭既清，中尉務必在梣谷北界駐留待命，靜候召回。</em></p>
+<p><em>另有一件私事相託：若中尉一行恰好途經阿斯特蘭納，煩請代為繞去東橋岸邊那間石木珠寶小坊，替我告訴母親<strong>梅琳</strong>——我在泰達希爾一切安好，此次救援並未負傷，讓她別再夜裡守著窗燈等信。</em></p>
+<p><em>願星辰指引各位</em><br />
+<em>月之哨兵　維拉·山步</em></p>
+</blockquote>
+<p>李斯特沒有跳過那一段，依舊平穩地將全文唸完。</p>
+<p>聽到「連恩救出」那幾個字，原本緊攥著衣角的費秋眼圈一熱，唇角剛揚起一半，卻在後面那兩行字落進耳裡時驟然僵住了。</p>
+<p>瞭望台上安靜得只剩下湖風吹過木簷的輕響。</p>
+<p>「……陣樁早被拔動……提前行祭……」費秋的聲音低得像從喉嚨裡擠出來，臉上的血色一點點褪盡，她攥著披風下襬的手微微發抖，「那個叫塔爾的村民……還有連恩手腕上的疤……是因為我偷了那枚骨符，牠們才提前動手的，對不對？」</p>
+<p>一旁的哈特垂下眼簾，沒有開口說半句圓場的話。</p>
+<p>李斯特收起羽信，將它仔細折好，轉過身直視著臉色發白的白髮少女，語氣既沒有苛責，也沒有廉價的寬慰：</p>
+<p>「陣樁一缺，裂隙失衡，牠們確實提前亂了陣腳。」他停頓了一拍，「但若沒有那枚骨符送進達納蘇斯、讓泰蘭妲看到薩特登島的鐵證，月神殿不會在第二天就調兵攻進脊骨堡，籠子裡三個人一個也活不下來。」</p>
+<p>費秋咬住下唇，眼眶紅得發疼，卻硬生生把眼淚憋了回去。</p>
+<p>「救下來的是真，沒能救回來的也是真。」李斯特淡淡道，「這筆帳不會因為連恩活著就一筆勾銷。記住這份重量，往後拔刀伸手之前，先想清楚誰會替妳付代價。」</p>
+<p>少女用力吸了口氣，低著頭沉默了許久，才沙啞地應了一聲：「……我知道了，中尉。」</p>
+<p>李斯特點了點頭，目光在信末那行簡短而克制的私事附言上略停一息，轉身步下哨台木階：「先去東橋替維拉帶個口信。剩下的事，回來再說。」</p>
+<hr />
+<p>跨過阿斯特蘭納東側木橋，繞開幾棵垂著銀綠氣根的古老垂柳，一間以灰白溪石壘牆、深褐原木搭頂的小巧工坊便安靜地藏在湖岸邊。</p>
+<p>推開半掩的木門，門楣上懸著的一串細小銀片風鈴發出清脆悅耳的「叮鈴」輕響。屋內沒有鐵匠鋪震耳欲聾的風箱與熱浪，只有一股淡淡的松脂、拋光鹿皮與細微礦粉混雜的溫潤氣味；靠窗的長工作檯上整齊排列著數十把大小不一的黃銅小銼刀、細鐵夾、放大透鏡，以及幾只盛放著月長石、夜眼石與淡黃琥珀原礦的淺木盤。</p>
+<p>一名坐在窗邊高凳上的中年女性夜精靈聞聲抬起頭來。</p>
+<p>她將一頭已夾雜了幾縷霜白細絲的<strong>栗色長髮</strong>鬆鬆挽在腦後，額角與眼尾已有了失去永生後才悄悄浮現的柔和細紋；當她摘下架在鼻梁上的黃銅細框透鏡看過來時，那雙溫潤清亮的<strong>淺琥珀褐色雙眼</strong>，竟與遠在泰達希爾的維拉如出一轍。</p>
+<p>只是在她將手裡半成品的哨兵銀紋披風扣放上工作檯時，費秋敏銳地注意到，那雙曾經不知雕琢過多少傳世銀飾的纖細手指，在離開工具時極輕微地顫抖了一下。</p>
+<p>「請問……是來取修補好的夜眼石鑲座，還是哨兵營那邊送來換扣的？」<strong>梅琳·山步</strong>語氣溫和地微笑問道。</p>
+<p>「都不是，山步夫人。」李斯特上前兩步，右手撫胸向這位長輩微微欠身，隨即從懷裡取出維拉的羽信與月神殿銀牌，「我叫李斯特，這兩位是哈特與費秋。我們剛從泰達希爾渡海過來——幾天前，我們曾與令嬡<strong>維拉</strong>在島上並肩出過一趟任務。這是她託角鷹獸寄來阿斯特蘭納的信，特地囑咐我們路過湖畔時，代她向您報個平安。」</p>
+<p>聽到「維拉」兩個字，梅琳原本平靜溫潤的臉龐登時亮了起來。她連忙起身繞過工作檯，雙手微顫地接過李斯特遞來的羽信，目光飛快掃過女兒那手一絲不苟的工整字跡，眼底緊繃著的一縷擔憂終於化作長長的一聲輕嘆與笑意。</p>
+<p>「這孩子……寫給自家母親的平安信，還寫得跟哨兵軍報一樣惜字如金。」梅琳笑著搖了搖頭，連忙轉身從小火爐上提起陶壺，替三人各倒了一杯散發桂葉香氣的熱茶，「快請坐，瞧你們一路風塵僕僕的，連袖口都還沾著海邊的濕泥呢。」</p>
+<p>「維拉前輩很厲害。」費秋雙手捧著熱茶，聲音比平日裡沉靜了幾分，卻依舊誠懇，「高階女祭司派了兩支月之哨兵中隊跟著她去救人，她一點傷都沒受，還把多蘭納爾的防線全穩住了。」</p>
+<p>「高階女祭司親自派隊……」梅琳微微一怔，隨即輕輕笑了起來，目光卻漸漸飄向敞開的北側木窗。</p>
+<p>窗外越過平靜的湖面，遠處是一片長滿高大冷杉與青松的蒼翠北山坡。</p>
+<p>「她從小就像她父親，<strong>索倫</strong>也是這樣。」梅琳的聲音低了下來，帶著歲月沉澱後的溫柔與一絲藏得很深的酸澀，「維拉小時候整天跟著她父親往梣谷北邊的山脊林道裡跑，學辨風向、認獸跡、拉反曲弓；只有下雨天進不了山，才肯乖乖坐在我這張工作檯旁邊，看我打磨月長石和銀飾。那時候我總念她坐不住，可她眼力比我還尖，哪塊原礦裡藏著一道頭髮絲細的暗裂，她一眼就能挑出來。」</p>
+<p>費秋聽得入神，輕輕點了點頭：「難怪維拉前輩在星風村撿起碎銀鏡看一眼就看出不對勁，原來她家裡是開珠寶工坊的。」</p>
+<p>「四年前大戰燒進阿斯特蘭納的時候，她正奉命調防在西邊林道。」梅琳指腹輕輕撫過工作檯邊緣一道陳舊的刻痕，神色平靜而遙遠，「索倫為了替撤退的村民爭取時間，帶著護林哨兵守在北邊山坡上，最後沒能下來……等維拉急行軍趕回湖畔時，山坡上的火都已經熄了。」</p>
+<p>屋內的空氣靜了一拍。連蹲在門邊的凱拉都安靜地伏低了前爪。</p>
+<p>「戰後大家都勸我跟著搬上達納蘇斯去，那邊工匠區安穩，離維拉也近。」梅琳望著窗外的北山坡，輕輕搖了搖頭，「可索倫就葬在那片松林底下。老工坊的爐火還溫著，我在湖邊留一盞燈，她在外頭就算跑得再遠，心裡總還知道回家的路在哪兒。」</p>
+<p>梅琳收回目光，轉頭看向眼前的李斯特，淺褐色的目光裡透著母親特有的通透與心疼：「中尉，我看得出來你們都是把後背交給彼此的戰友。這孩子打從四年前沒趕上見她父親最後一面起，就把身後所有人的安危全往自己肩上扛——什麼累都不說，連受了傷也自己躲著上藥。連我當年替她磨好、鑲在她右腰短刃柄首上的那枚<strong>琥珀月長石</strong>，聽哨兵營的姐妹說，她也只敢在沒人的夜裡偷偷拿鹿皮擦兩下。」</p>
+<p>李斯特安靜地聽著，沒有說多餘的安慰，只鄭重地頷首道：「令嬡在泰達希爾救下了許多無辜百姓的性命，也是我們能平安活著走下那座島的支柱。索倫閣下若在天有靈，會以她為榮。」</p>
+<p>梅琳眼眶微熱，唇角重新綻開一抹溫柔的笑意。她轉身從工作檯角落的淺木盤裡，挑出一塊拇指指甲大小、已被打磨得圓潤透亮、在窗光下透出蜂蜜般暖黃色澤的梣谷<strong>琥珀碎晶</strong>，用一小方乾淨的細亞麻布仔細包好，輕輕放進了費秋掌心裡。</p>
+<p>「剛剛聽中尉說，妳這小姑娘臨別時還答應過要從人類海港帶閃亮亮的紀念品給她？」梅琳慈愛地拍了拍費秋的手背，「這塊梣谷老松下挖出來的邊角碎晶不算什麼貴重東西，妳留著當路上的護身小物。將來若是哪天你們又碰上她，替我轉告她一句——下次換防路過湖邊，別又只在橋頭修完箭羽就走，好歹進門喝碗熱湯。」</p>
+<p>費秋鄭重其事地雙手合攏握緊那方溫熱的細布包，用力點了點頭：「夫人您放心！不管是在島上還是在哪片海邊重逢，我一定親口把這句話帶給維拉前輩。」</p>
+<hr />
+<p>走出湖畔珠寶小坊時，午後的陽光已斜斜沉向西方樹冠。</p>
+<p>在阿斯特蘭納南橋頭的哨站裡，熟悉南線地形的資深斥候替李斯特攤開了一張標滿紅黑炭筆的卡林多中南部詳圖。</p>
+<p>「中尉，如果各位真打算往東南去塵泥灣，千萬別再往東走大官道。」斥候用指尖點了點阿斯特蘭納東側大片被塗上暗紅警戒圈的林區，「東邊的戰歌伐木場這兩個月擴張得很兇，部落獸人斥候成群結隊，從那裡穿去北貧瘠之地的十字路口，十有八九會和部落的主力巡騎撞個正著。」</p>
+<p>「往南能繞嗎？」李斯特問道。</p>
+<p>「從阿斯特蘭納往南穿過幽靜林道，山腳下有一條古老的天然穿山隧道，叫**『石爪小徑』<strong>。」斥候的手指從正南方一路往下滑，停在群山交界處一道狹長的山口符號上，「穿過山腹隧道直接連著</strong>石爪山脈<strong>的狂風峭壁，再順著東南口切進</strong>南貧瘠之地**——那裡離十字路口的部落重兵遠得多，還能經過矮人探險者協會駐守的<strong>巴爾莫丹</strong>挖掘要塞，再往東半日就是塵泥沼澤西口。」</p>
+<p><em>矮人挖掘場。</em> 聽到「巴爾莫丹」四個字，李斯特與兩名學徒不動聲色地交換了一眼——〈主宰之劍〉搶回來的殘頁裡，寫的正是「矮人掘出之青銅舊物」。</p>
+<p>謝過斥候、領了借抄的路線簡圖走出哨站後，三人一豹在南橋盡頭的古松陰影下停住了腳步。</p>
+<p>紫金色的晚霞靜靜鋪在湖面上，遠處東岸那間石木小坊的窗邊，一盞溫黃柔和的小燈已早早點亮了起來。</p>
+<p>「中尉。」</p>
+<p>一直沉默走在身側的哈特忽然停下腳步，轉過身來，冷琥珀金色的目光直直望向李斯特：「維拉前輩信裡寫得很清楚——黑海岸的薩特源頭已經斷了，高階女祭司臨行手諭是讓我們查清北岸，就留在梣谷北界駐留待命。」</p>
+<p>費秋微怔了一下，也收起動作看向李斯特。</p>
+<p>「達納蘇斯那邊，范達爾已經封了北台，維拉前輩和科瑞薩斯大人在島上人手吃緊。」哈特的聲音平穩而坦率，沒有質問，只是把最現實的局勢攤開在檯面上，「〈暮光古籍〉已經派角鷹獸送回去了，那張塵泥灣的殘頁一樣可以託哨站轉報給月神殿和賽拉摩。按軍令，我們今天應該轉回奧伯丁搭船北返。」</p>
+<p>湖風穿過松針，發出一陣低沉的沙沙聲。</p>
+<p>李斯特沒有立刻回答，也沒有拿「阻止邪教陰謀」之類的大義當擋箭牌。他靠在橋頭粗糙的木欄邊，望著南方群山漸漸沉入暮色的輪廓，沉默了足足十息，才緩緩轉過身面對兩名年輕同伴。</p>
+<p>「你說得沒錯，哈特。按軍令，我今天應該帶你們掉頭回島。」</p>
+<p>他的聲音平靜得沒有半點修飾，卻比一路上任何一次下令都更沉重：「但魯瑟蘭村那個人類使者提過兩件事——賽拉摩有一位叫妮芙瑞迪爾·星落的藍眼遊俠；而暴風王國南邊的驛道上，近來也有一名孤身替流民治傷的藍眼高等精靈女醫者。」</p>
+<p>費秋呼吸微微一滯——她立刻想起幽影谷那間冷清小屋的正牆上，那幅擦得一塵不染的雙人畫像。</p>
+<p>「四年前我退進幽影谷，以為只要把舊木杖靠在牆角、不再去碼頭等信，過去就能安安靜靜留在牆上。」李斯特低頭看了一眼自己纏著藥布的左手，再抬眼時，目光裡沒有逃避，只有徹底想清楚代價後的冷冽清明，「可她可能還活著。如果我今天照著軍令北返達納蘇斯，這條線一斷，往後就算再等十年，我也未必還能再聽見半點回音。」</p>
+<p>他站直身子，把最壞的後果一句不漏地攤在兩人面前：</p>
+<p>「穿過石爪小徑往南走，出了梣谷，月神殿的銀紋手令就再也護不住我們；達納蘇斯那頭，我等於把維拉和科瑞薩斯留在風口浪尖上孤掌難鳴；若是范達爾藉機參我一本抗命離崗、擅闖南線，連高階女祭司也未必能替我兜住。這是我李斯特·影歌一個人的私心，不該把你們倆的前程和性命一併拖下水。」</p>
+<p>他從懷裡取出一支炭筆與空白便箋：「阿斯特蘭納明早就有哨兵補給車隊北返奧伯丁。你們拿我的親筆條子回去歸隊，所有抗命之責由我一人承擔。」</p>
+<p>南橋頭靜得只剩下水波輕拍橋樁的聲響。</p>
+<p>哈特靜靜盯著眼前這位從未在他們面前低過頭、此刻卻毫無掩飾承認私心的退役中尉看了許久。年輕獵人的目光掠過李斯特背上那根親手取回的舊木杖，又下意識低頭掃過自己領口皮繩上的舊風紋骨哨。</p>
+<p>他知道什麼叫「慢了一步，就再也見不到想見的人」。</p>
+<p>「回奧伯丁也治不好泰達希爾爛掉的樹根。」哈特終於開口，語氣依舊硬邦邦的，卻反手將弓袋往肩上提緊了半寸，率先朝南方林道邁出半步，「而且……如果連自己最想找的人都不敢去追，中尉你這四年就白熬了。走吧。」</p>
+<p>腳邊的夜刃豹凱拉彷彿聽懂了主人的決定，輕抖銀灰毛皮，無聲跟到哈特身側。</p>
+<p>一旁的費秋沉默地看了看手裡梅琳夫人贈予的那方細亞麻布碎晶包，將它小心塞進內襟暗袋貼身收好，抬起頭時，碧綠的雙眼少了幾分剛出幽影谷時的輕快天真，卻多了一股沉甸甸的韌勁。</p>
+<p>「我欠星風村和維拉前輩的帳還沒還清，現在兩手空空回去我也沒臉見人。」少女把雙匕首的皮扣扣緊，輕聲補了一句，「再說……畫像裡那位藍眼睛姐姐，我也想親眼見一見她本人。」</p>
+<p>李斯特望著眼前這兩名不再只是跟在身後聽令的年輕同伴，收起空白便箋，沉默地點了點頭。</p>
+<p>「跟緊。出了這片林子，前面就沒有回頭路了。」</p>
+<p>三人一豹轉身離開波光粼粼的湖畔，沿著阿斯特蘭納南方蜿蜒起伏的古松林道，一步步邁向群山陰影裡那道幽深寂靜的石爪小徑入口。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapters/12-古樹與巨劍.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../interludes/幕間04-木鳥與碎骨.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapters/12-古樹與巨劍.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../interludes/幕間04-木鳥與碎骨.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

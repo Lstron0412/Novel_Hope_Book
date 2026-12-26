@@ -1,0 +1,301 @@
+<!DOCTYPE HTML>
+<html lang="zh-Hant" class="rust" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>第五章、脊骨堡的暗影 - 希望</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="以艾澤拉斯與泰達希爾為背景的長篇奇幻小說《希望》">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="../highlight.css">
+        <link rel="stylesheet" href="../tomorrow-night.css">
+        <link rel="stylesheet" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "../";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "ayu" : "rust";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="../簡介.html">簡介</a></li><li class="chapter-item expanded affix "><li class="part-title">第一部：泰達希爾的暗影</li><li class="chapter-item expanded "><a href="../chapters/00-序章.html">序章</a></li><li class="chapter-item expanded "><a href="../chapters/01-深夜來信.html">第一章、深夜來信</a></li><li class="chapter-item expanded "><a href="../chapters/02-走出幽影谷.html">第二章、走出幽影谷</a></li><li class="chapter-item expanded "><a href="../chapters/03-多蘭納爾的裂痕.html">第三章、多蘭納爾的裂痕</a></li><li class="chapter-item expanded "><a href="../chapters/04-星風村的餘燼.html">第四章、星風村的餘燼</a></li><li class="chapter-item expanded "><a href="../interludes/幕間01-月井邊的餘燼.html">幕間：月井邊的餘燼</a></li><li class="chapter-item expanded "><a href="../chapters/05-脊骨堡的暗影.html" class="active">第五章、脊骨堡的暗影</a></li><li class="chapter-item expanded "><a href="../chapters/06-暗影伏擊與入夢.html">第六章、暗影伏擊與入夢</a></li><li class="chapter-item expanded "><a href="../chapters/07-夢魘與獠牙.html">第七章、夢魘與獠牙</a></li><li class="chapter-item expanded "><a href="../interludes/幕間02-塵泥灣的白花.html">幕間：塵泥灣的白花</a></li><li class="chapter-item expanded "><a href="../chapters/08-達納蘇斯的暗流.html">第八章、達納蘇斯的暗流</a></li><li class="chapter-item expanded "><a href="../chapters/09-風起賽拉摩.html">第九章、風起賽拉摩</a></li><li class="chapter-item expanded "><a href="../interludes/幕間03-焦土與金星.html">幕間：焦土與金星</a></li><li class="chapter-item expanded affix "><li class="part-title">第二部：塵泥與暗潮</li><li class="chapter-item expanded "><a href="../chapters/10-迷霧長橋.html">第十章、迷霧長橋</a></li><li class="chapter-item expanded "><a href="../chapters/11-亞米薩蘭的吊墜.html">第十一章、亞米薩蘭的吊墜</a></li><li class="chapter-item expanded "><a href="../chapters/12-古樹與巨劍.html">第十二章、古樹與巨劍</a></li><li class="chapter-item expanded "><a href="../chapters/13-梣谷的羽信.html">第十三章、梣谷的羽信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間04-木鳥與碎骨.html">幕間：木鳥與碎骨</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">希望</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="第五章脊骨堡的暗影"><a class="header" href="#第五章脊骨堡的暗影">第五章、脊骨堡的暗影</a></h1>
+<p>翌日清晨，天邊才剛泛起一抹慘淡的魚肚白，四人一豹便已悄然離開多蘭納爾南門，沿著通往亞里斯瑞恩之池的林間獸徑向南疾行。</p>
+<p>經過昨日星風村的一役，隊伍裡的氣氛明顯沉凝了許多。費秋不再像剛離開幽影谷時那樣東張西望地找話題，一路上只是抿著嘴緊跟在李斯特身後，手掌時不時隔著衣領按一下胸口；哈特與夜刃豹凱拉則一左一右護在側翼，連踏過落葉的腳步都放得極輕。</p>
+<p>越往南走，林間的光線便越發幽暗。當他們在午前繞過亞里斯瑞恩之池邊緣時，連平日裡清澈見底的池水都泛著一層死氣沉沉的灰翳，四周聽不見半聲鳥鳴與蛙鼓，只有常年不散的乳灰色濃霧從南方的山谷深處源源不斷地湧出。</p>
+<p>「過了前面那道石脊，就是脊骨堡的外圍勢力範圍了。」</p>
+<p>走在最前方的維拉停下腳步，半蹲在一截倒伏的朽木旁，指尖輕輕撫過泥地上幾道尚未被露水沖平的拖拽溝痕與幾粒碎裂的夜眼石殘渣——那正是昨晚從星風村一路延伸過來的痕跡。</p>
+<p>「脊骨堡的熊怪從上個月開始就變得異常躁動，幾乎每隔兩三天就會傳出襲擊林道哨站的報告。」維拉壓低嗓音，手指搭在腰間的反曲長弓上，淺褐眼眸穿透層層白霧望向深谷，「根據我前幾週在外圍觀察到的跡象，牠們的氏族首領最近把大批族人全召回了谷底，似乎正在籌備某種大規模儀式。我們今天的任務是摸清那座祭壇的底細，確認那些失蹤村民的下落，以及翡翠夢境是否真的在那裡出現了裂口。」</p>
+<p>「熊怪真的懂得布置那麼複雜的法術儀式嗎？」費秋忍不住小聲問道，語氣裡少了幾分往日的好奇，多了幾分凝重，「牠們以前不是頂多在營地裡立幾根木頭圖騰嗎？」</p>
+<p>「瘤背熊怪不如妳想得那麼愚蠢，但這也確實超出了牠們原有的能力。」李斯特目光冷峻地掃過四周扭曲乾枯的灌木，「四年前在費伍德森林，我們就見過整支熊怪部族被墮落力量驅使，淪為邪惡儀式的祭品與打手。這一次恐怕比當年還要棘手。」</p>
+<p>維拉贊同地點了點頭，轉頭深深看了費秋一眼：「費秋，妳要記住——真正的威脅從來不是這些發狂亂吼的熊怪，而是躲在濃霧後面操縱牠們的那雙手。待會兒到了觀察點，所有人聽李斯特中尉和我的手勢行事，絕不准擅自暴露行蹤。」</p>
+<p>費秋眼神微微閃爍了一下，低聲應道：「……知道了。」</p>
+<hr />
+<p>行至午後，霧氣濃得幾乎連十步外的樹影都難以辨認，空氣中開始飄來一股刺鼻的血腥與焦腐氣味。</p>
+<p>在維拉熟練的引領下，四人一豹借著風向掩護，悄無聲息地攀上了脊骨堡北側一處覆滿藤蔓的陡峭岩台。撥開垂落的枯藤往下望去，整座谷底的景象頓時盡收眼底——</p>
+<p>谷地中央矗立著一座用巨石粗糙堆砌而成的龐大祭壇。至少上百頭雙眼泛著血光的瘤背熊怪正聚集在祭壇四周，手中高舉著沾滿血跡的骨棒與石斧，伴隨著薩滿沙啞古怪的嘶吼聲，圍繞著石台跳著癲狂而扭曲的戰舞。</p>
+<p>在祭壇外圍的岩壁下方，整排用粗木捆紮的囚籠裡正關著三名昏迷不醒的夜精靈俘虜；哈特一眼便認出其中那個穿著星風村學徒背心、額頭帶傷的年輕人，正是老木匠瑟隆苦苦尋找的孫子連恩。所幸三人的胸口仍有微弱起伏，暫時還沒有性命之憂。</p>
+<p>「看祭壇上面那個標誌……」費秋倒吸了一口涼氣，壓低聲音指向石台正中央。</p>
+<p>只見祭壇底部擺滿了從星風村神龕搶來的月神銀鏡與夜眼石，只是那些原本應該散發柔和銀光的寶石此刻全數變得焦黑黯淡；而在石台表面，赫然烙印著一枚比熊怪胸口大上數十倍的「扭曲樹枝」圖案，正一明一暗地滲出詭異的微光。</p>
+<p>「是那個墮落印記沒錯。」維拉瞇起雙眼，呼吸都放慢了半拍，「但更不對勁的是祭壇正上方……那裡有一道裂縫。」</p>
+<p>李斯特屏住氣息，凝神望向祭壇中央的半空。</p>
+<p>那裡的空氣彷彿被某種無形的利爪硬生生撕開了一道一人多高的翠綠色裂隙。原本應該充滿生機的翡翠色光芒，在裂隙邊緣卻纏繞著如血管般蠕動的暗紫黑霧；僅僅是隔著數十丈的距離注視著那道裂口，一股混雜著無數怨毒低語的陰冷浪潮便驟然鑽進了李斯特的腦海！</p>
+<p>李斯特太陽穴猛地一陣刺痛，眼前的景象驟然晃動重疊，恍惚間竟像是回到了萬年前天崩地裂的戰場。他悶哼一聲，身體晃了晃，單手撐住了身旁的岩石。</p>
+<p>「中尉？」守在旁邊的哈特察覺到他的異樣，連忙伸手扶住他的手臂。</p>
+<p>「……我沒事。」李斯特深吸了一口冰涼的霧氣，強行將體內翻湧的德魯伊共鳴壓了下去，額角已滲出一層細汗，「裂隙裡洩出來的力量確實連通著翡翠夢境……但它已經被徹底污染了。那些熊怪薩滿正在用夜眼石殘存的月光魔力擴大裂口。」</p>
+<p>維拉迅速估算了一遍谷底的兵力與巡邏哨位，果斷做出判斷：「谷底至少有一百二十頭以上的熊怪，而且囚籠緊貼著薩滿主帳，憑我們四個人硬闖跟送死沒兩樣，還會害俘虜當場喪命。好消息是活人祭品還沒被動用，儀式顯然還缺最後的步驟——我們現在立刻退回多蘭納爾，讓熊皮大人和科瑞薩斯大人調集所有能動的哨兵來救人。」</p>
+<p>聽到「退回多蘭納爾」五個字，趴在岩台邊緣的費秋心頭猛地一緊。</p>
+<p>昨晚文書官在大樹廳長廊下那句冷冰冰的話語，伴隨著艾莉雅婆婆枯瘦顫抖的雙手，猛地撞進她腦海——<em>「只要議事桌上沒有擺出確鑿無疑的墮落物證，塔隆凱大人絕不會簽字抽調守軍去闖脊骨堡那片濃霧的。」</em></p>
+<p>她的視線飛快地在祭壇四周掃過——只見主祭壇外圍按八方方位立著八根用來穩定裂隙氣流的矮石陣樁，其中最靠近西北岩台濃霧邊緣的那根陣樁距離中央熊怪群有一段空隙，旁邊只站著一頭背對斜坡、正隨著鼓點搖晃腦袋的熊怪守衛；而在那根陣樁頂端的凹槽裡，正嵌著一枚巴掌大小、刻滿螺旋紋路的慘白<strong>骨質符文</strong>。</p>
+<p>「我們得帶一件物證回去！」費秋壓低聲音急促地說道，手指指向西北角那根外圍陣樁，「你們看最邊上陣樁那枚骨頭符文——要是不帶點實證回去擺在桌上，多蘭納爾誰也不敢簽字出兵的！」</p>
+<p>「妳瘋了嗎？那下面全是紅眼熊怪！」哈特瞪大了眼睛，毫不猶豫地低聲斥責。</p>
+<p>「那頭守衛隨鼓點轉身時有幾息死角，濃霧剛好壓到石樁邊，我有把握潛過去拿了就走——」</p>
+<p>「不行。」李斯特冷冷打斷了她，銀白色的目光裡沒有半分商量的餘地，「那八根石樁是穩定裂隙外圍的陣腳，隨便拔掉一枚誰也不知道會引發什麼後果。情報已經足夠了，全體立刻按原路撤離，這是命令。」</p>
+<p>說罷，維拉率先向後滑下岩台確認退路，李斯特與帶著凱拉的哈特也緊隨其後轉身掩護。</p>
+<p>落在隊伍最後方的費秋咬緊了下唇。她回頭看了一眼木籠裡生死未卜的少年連恩，又看了一眼濃霧邊緣那根近在咫尺的石樁。指尖猶似殘留著昨晚石水槽邊洗不掉的鐵鏽味，一股混雜著倔強與不甘的衝動終究壓過了恐懼。</p>
+<p><em>只要幾息……拿到手馬上就追上中尉他們！</em></p>
+<p>趁著前方三人轉過岩角視線受阻的剎那，費秋沒有跟上去，而是猛地壓低呼吸融入濃霧與藤蔓的暗影之中，整個人如一片沒有重量的落葉般順著斜坡無聲滑下！</p>
+<p>弗拉胡恩誇讚過的潛行天賦在這一刻發揮到了極致。她貼著濕滑的苔石摸到濃霧邊界，抓準陣樁旁那頭熊怪守衛仰頭咆哮的空檔，探手將凹槽裡那枚冰冷刺骨的骨質符文一把摳入腰間皮袋，隨即足尖一點，借著白霧掩護飛快竄回岩台後方的林坡！</p>
+<p>當費秋氣喘吁吁地追上剛停下腳步察覺人數不對的三人時，維拉的目光幾乎在第一時間便死死鎖定了她還沒來得及扣緊、正透出一絲慘綠微光的皮袋邊緣。</p>
+<p>「妳做了什麼？！」維拉的聲音壓得極低，眼神卻凌厲得像出鞘的刀鋒。</p>
+<p>「別緊張，牠們真的沒發現！我只是把最外圍那枚符文摸過來當證據而已——」費秋勉強擠出一抹討好的笑容，拍了拍腰間的皮袋。</p>
+<p>李斯特的臉色驟然沉得可怕：「費秋·道恩！我剛才說過那是穩壓陣腳——立刻把東西封好，所有人全速撤退！」</p>
+<p>然而他的話音甚至還沒落定，身後的谷底驟然傳來一聲彷彿空間撕裂般的沉悶爆響！</p>
+<p>缺了西北角陣樁的牽制，半空中的翠綠裂隙猛然失衡歪斜，一道狂暴失控的紫綠氣浪如巨鞭般率先橫掃過谷底中央祭壇！圍在壇邊起舞的數十頭瘤背熊怪當場被炸得人仰馬翻，整座營地頃刻陷入互相踐踏的混亂與暴怒咆哮之中；唯有散在北側山坡高處的十幾頭外圍熊怪斥候逃過氣浪波及，血紅的獸瞳齊刷刷鎖定了岩台上方的動靜！</p>
+<p>「趁谷底主力被裂隙氣浪堵住，快走！」</p>
+<p>維拉當機立斷，反手張弓搭箭，「咻咻」兩箭精準射翻最先攀上岩壁的兩頭熊怪斥候，轉身帶頭朝北方密林疾奔而去。</p>
+<p>「凱拉，護住側翼！」哈特邊跑邊回身放箭，一箭釘入後方追兵的眼窩，同時壓不住滿腔怒火朝身旁的費秋吼道，「這一切全都是妳害的！我說過多少次不准擅自脫隊！」</p>
+<p>「對不起……現在不是吵架的時候嘛！」</p>
+<p>費秋狼狽地揮動雙匕首格開側面灌木叢裡撲出的一隻熊爪，額頭上卻已滿是冷汗——不只是因為咬在身後的那十幾頭外圍追兵，更因為貼在她腰側皮袋裡的那枚骨質符文，此刻竟變得像烙鐵一樣滾燙，甚至隔著皮革一下又一下地劇烈搏動！</p>
+<p>濃霧成了最凶險的迷宮。利爪撕裂樹皮的刺耳聲響從兩側林坡逼近，五六頭熟知地形的紅眼熊怪斥候抄近路從斜坡上猛躍而下，硬生生截斷了前方的林道！</p>
+<p>「別停步，我開路！維拉斷後！」</p>
+<p>李斯特暴喝一聲，不退反進地迎著最前方的兩頭熊怪正面衝了上去！手中軍用月刃化作兩道匹練般的銀光，硬生生在爪影中劈開一條缺口，左臂護甲卻也被利爪劃開三道深痕；夜刃豹凱拉緊跟著從李斯特身側騰空躍起，狠狠撲倒第三頭企圖偷襲哈特的熊怪，維拉則在奔跑間連珠放箭，將後頭追來的熊怪獵手逼退回霧中。</p>
+<p>一路退至亞里斯瑞恩之池北岸的湍急溪谷時，費秋在維拉的喝令下將身上大半的煙霧粉全數砸向石灘，四人一豹順著冰冷刺骨的溪流涉水而下截斷氣味，趕在谷底大股熊怪重整追出濃霧前，渾身濕透、精疲力竭地退回了多蘭納爾。</p>
+<hr />
+<p>這一夜的多蘭納爾被厚重的烏雲死死壓住，不見半點月光與星辰。</p>
+<p>科瑞薩斯沒有驚動前廳的塔隆凱，直接帶著狼狽不堪的四人穿過側廊，走進大樹廳頂層專門用來舉行秘密議事的靜室。阿斯瑞達斯·熊皮早已等候在內；科瑞薩斯反手落下厚重的木門插銷，點亮了桌角幾盞柔和的月光燈，微光在木牆上投下搖晃的枝葉暗影。</p>
+<p>「外圍哨站剛才已經傳回急報，脊骨堡的熊怪像炸了窩一樣往北邊湧出來了，連班奈希爾獸穴外圍都出現了牠們的前鋒。」熊皮神色凝重地看著渾身是傷的小隊，目光最後落在低垂著頭的費秋身上，「聽科瑞薩斯說，你們從祭壇上帶回了某樣東西？」</p>
+<p>費秋緊咬著嘴唇，手指微微發抖地解下腰間那個幾乎快被燙焦的小皮袋，雙手捧著放到光滑的原木長桌上，深深低下了頭：「對不起，中尉、維拉前輩、哈特……是我違抗了撤退命令。我昨晚聽見文書官說沒有物證就不肯出兵救連恩他們，才想著一定要帶一樣證據回來……我不知道會害大家差點回不來。」</p>
+<p>李斯特冷冷看了她一眼，終究沒有在這個時候多加苛責，只是沉聲道：「處分的事等任務結束再算。科瑞薩斯，你先看看這東西。」</p>
+<p>皮袋敞開，那枚巴掌大的骨質符文滾落在桌面上。它通體呈現出死寂的慘白色，細密的螺旋符記深處正源源不斷地滲出幽綠與暗紫交織的微光，一股令人毛骨悚然的腐朽寒意瞬間瀰漫整間靜室——桌角一盆原本翠綠的月牙蕨，靠近符文那一側的葉片竟以肉眼可見的速度捲曲枯黃！</p>
+<p>「這東西的氣息非常不妙……」哈特眉頭緊皺，下意識按住腳邊焦躁低吼的凱拉往後退了半步。</p>
+<p>科瑞薩斯深吸一口氣，將雙掌懸空覆在骨質符文上方三寸處，閉上雙眼，低聲吟誦起古老的達納蘇斯自然咒文。翠綠色的德魯伊微光從他掌心垂落，然而才剛觸及符文表面的紫綠幽光，便發出宛如冷水滴入熱油般的刺耳嘶響！</p>
+<p>片刻後，科瑞薩斯猛然睜開雙眼，整個人向後退了半步，臉色蒼白如紙：「果然是這樣……這不是熊怪自己造得出來的圖騰，這是<strong>翡翠夢魘</strong>的造物。」</p>
+<p>「夢魘？」維拉神色一凜，「四年前大戰結束後，塞納里奧議會不是宣稱夢境邊界的異常已經平息了嗎？」</p>
+<p>「夢魘從來就沒有真正消失過，維拉。」阿斯瑞達斯·熊皮沉重地嘆了口氣，「這枚骨質符文是夢魘眷屬用來錨定空間的媒介——脊骨堡那道裂隙正在成為連接翡翠夢魘與泰達希爾現實的橋樑。更糟的是，一旦它脫離了原本的祭壇法陣，它本身就會變成一枚活生生的信標，不斷侵蝕周圍的自然能量，並把暗處真正的幕後黑手吸引過來。」</p>
+<p>費秋臉色刷地白了：「信、信標？那我把它帶回多蘭納爾，豈不是會害鎮上的難民——」</p>
+<p>「現在後悔已經太遲了，我們沒有多少時間。」科瑞薩斯轉身從內室櫃中取出一只巴掌見方、由千年鐵木雕成並刻滿伊露恩銀紋符記的厚重木盒。他小心翼翼地用浸過月井聖水的布帛裹住骨質符文放入盒中，闔上盒蓋後連續拍下三道散發銀白微光的封印咒印，室內那股令人窒息的陰冷邪氣這才總算被壓制下去。</p>
+<p>「多蘭納爾的結界擋不住這種層級的腐化，我的封印最多也只能壓制它兩三天。」科瑞薩斯雙手按在木盒上，琥珀色的眼眸直視李斯特，「唯有達納蘇斯塞納里奧區的古老法陣能徹底銷毀或封存它——而且有了這枚鐵證，就算塔隆凱想瞞也瞞不住了。只要你們把它直接呈交給大德魯伊范達爾大人，首都必定會立刻派主力鐵衛南下清剿脊骨堡、救出被困的村民。」</p>
+<p>聽到「范達爾大人」這個名字，李斯特銀白色的眸子微不可察地暗了一瞬，但看著桌上那只仍在隱隱發冷的木盒，他很清楚眼下別無選擇。「多蘭納爾和獸穴這邊怎麼辦？」</p>
+<p>「我和科瑞薩斯會留下來坐鎮。」熊皮拍了拍厚重的護肩，語氣決然，「既然脊骨堡的熊怪已經傾巢而出，班奈希爾獸穴今晚到明天必定會成為牠們衝擊的首要目標。我們兩個老傢伙就算拚上性命，也會帶著鎮上的哨兵守住獸穴裡沉睡的同袍——因此我們沒辦法再分出多餘的兵力護送你們了。」</p>
+<p>「也不需要大部隊護送。」維拉冷靜地開口，「既然這枚符文會吸引敵人，目標越小、行動越快反而越安全。從多蘭納爾往西北走僻靜的古樹山脊小道，急行軍一天半就能抵達達納蘇斯外圍。」</p>
+<p>李斯特思索片刻，點頭拍板：「就這麼辦。不拆散人手了——我、維拉、哈特、還有費秋，我們四個人原班人馬一起護送木盒前往達納蘇斯。」</p>
+<p>聽見中尉沒有把闖了大禍的自己踢出隊伍，一直低著頭的費秋猛地抬起眼眶微紅的臉龐，張了張嘴，最後化作一記重重的點頭。</p>
+<p>科瑞薩斯將那只沉甸甸的月神封印木盒鄭重交到李斯特手中，壓低聲音叮囑道：「明天破曉前就從西側暗門動身吧，李斯特。記住，這枚符文吸引來的恐怕不只是被控制的熊怪，也許還有其他潛伏在泰達希爾暗影裡、連我們都未曾預料的存在……千萬小心。」</p>
+<p>李斯特接過冰涼沉重的鐵木盒，將它牢牢收進行囊最深處。推開靜室木窗的一角，外頭烏雲低垂，連最後一絲星光也被夜霧吞沒了。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../interludes/幕間01-月井邊的餘燼.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapters/06-暗影伏擊與入夢.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../interludes/幕間01-月井邊的餘燼.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapters/06-暗影伏擊與入夢.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>
