@@ -1,0 +1,421 @@
+<!DOCTYPE HTML>
+<html lang="zh-Hant" class="rust" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>第三十章、黎明林間的錯步 - 希望</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="以艾澤拉斯與泰達希爾為背景的長篇奇幻小說《希望》">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="../highlight.css">
+        <link rel="stylesheet" href="../tomorrow-night.css">
+        <link rel="stylesheet" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "../";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "ayu" : "rust";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="../簡介.html">簡介</a></li><li class="chapter-item expanded affix "><li class="part-title">第一部：泰達希爾的暗影</li><li class="chapter-item expanded "><a href="../chapters/00-序章.html">序章</a></li><li class="chapter-item expanded "><a href="../chapters/01-深夜來信.html">第一章、深夜來信</a></li><li class="chapter-item expanded "><a href="../chapters/02-走出幽影谷.html">第二章、走出幽影谷</a></li><li class="chapter-item expanded "><a href="../chapters/03-多蘭納爾的裂痕.html">第三章、多蘭納爾的裂痕</a></li><li class="chapter-item expanded "><a href="../chapters/04-星風村的餘燼.html">第四章、星風村的餘燼</a></li><li class="chapter-item expanded "><a href="../interludes/幕間01-月井邊的餘燼.html">幕間：月井邊的餘燼</a></li><li class="chapter-item expanded "><a href="../chapters/05-脊骨堡的暗影.html">第五章、脊骨堡的暗影</a></li><li class="chapter-item expanded "><a href="../chapters/06-暗影伏擊與入夢.html">第六章、暗影伏擊與入夢</a></li><li class="chapter-item expanded "><a href="../chapters/07-夢魘與獠牙.html">第七章、夢魘與獠牙</a></li><li class="chapter-item expanded "><a href="../interludes/幕間02-塵泥灣的白花.html">幕間：塵泥灣的白花</a></li><li class="chapter-item expanded "><a href="../chapters/08-達納蘇斯的暗流.html">第八章、達納蘇斯的暗流</a></li><li class="chapter-item expanded "><a href="../chapters/09-風起賽拉摩.html">第九章、風起賽拉摩</a></li><li class="chapter-item expanded "><a href="../interludes/幕間03-焦土與金星.html">幕間：焦土與金星</a></li><li class="chapter-item expanded affix "><li class="part-title">第二部：塵泥與暗潮</li><li class="chapter-item expanded "><a href="../chapters/10-迷霧長橋.html">第十章、迷霧長橋</a></li><li class="chapter-item expanded "><a href="../chapters/11-亞米薩蘭的吊墜.html">第十一章、亞米薩蘭的吊墜</a></li><li class="chapter-item expanded "><a href="../chapters/12-古樹與巨劍.html">第十二章、古樹與巨劍</a></li><li class="chapter-item expanded "><a href="../chapters/13-梣谷的羽信.html">第十三章、梣谷的羽信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間04-木鳥與碎骨.html">幕間：木鳥與碎骨</a></li><li class="chapter-item expanded "><a href="../chapters/14-石爪與荒原.html">第十四章、石爪與荒原</a></li><li class="chapter-item expanded "><a href="../interludes/幕間05-費伍德的灰.html">幕間：費伍德的灰</a></li><li class="chapter-item expanded "><a href="../chapters/15-樹蔭旅店的灰燼.html">第十五章、樹蔭旅店的灰燼</a></li><li class="chapter-item expanded "><a href="../chapters/16-白塔與白花.html">第十六章、白塔與白花</a></li><li class="chapter-item expanded "><a href="../chapters/17-狂潮與懷錶.html">第十七章、狂潮與懷錶</a></li><li class="chapter-item expanded "><a href="../chapters/18-泥潭裡的法陣.html">第十八章、泥潭裡的法陣</a></li><li class="chapter-item expanded "><a href="../chapters/19-蕨牆村的迷霧.html">第十九章、蕨牆村的迷霧</a></li><li class="chapter-item expanded "><a href="../chapters/20-真偽時光盤.html">第二十章、真偽時光盤</a></li><li class="chapter-item expanded "><a href="../chapters/21-黑龍與餘焰.html">第二十一章、黑龍與餘焰</a></li><li class="chapter-item expanded "><a href="../chapters/22-潮分東西.html">第二十二章、潮分東西</a></li><li class="chapter-item expanded "><a href="../interludes/幕間06-雙海與黃沙.html">幕間：雙海與黃沙</a></li><li class="chapter-item expanded affix "><li class="part-title">第三部：流沙與蟲牆</li><li class="chapter-item expanded "><a href="../chapters/23-鹽湖與火箭.html">第二十三章、鹽湖與火箭</a></li><li class="chapter-item expanded "><a href="../chapters/24-鐵爐與暗月.html">第二十四章、鐵爐與暗月</a></li><li class="chapter-item expanded "><a href="../chapters/25-沙海與灰角.html">第二十五章、沙海與灰角</a></li><li class="chapter-item expanded "><a href="../chapters/26-流沙的迴響.html">第二十六章、流沙的迴響</a></li><li class="chapter-item expanded "><a href="../chapters/27-夜色鎮的空房.html">第二十七章、夜色鎮的空房</a></li><li class="chapter-item expanded "><a href="../chapters/28-環形山的晨光.html">第二十八章、環形山的晨光</a></li><li class="chapter-item expanded "><a href="../interludes/幕間07-燈火與晨光.html">幕間：燈火與晨光</a></li><li class="chapter-item expanded "><a href="../chapters/29-塞納里奧的旗幟.html">第二十九章、塞納里奧的旗幟</a></li><li class="chapter-item expanded "><a href="../chapters/30-黎明林間的錯步.html" class="active">第三十章、黎明林間的錯步</a></li><li class="chapter-item expanded "><a href="../chapters/31-費伍德的證人.html">第三十一章、費伍德的證人</a></li><li class="chapter-item expanded "><a href="../chapters/32-暮光與低語.html">第三十二章、暮光與低語</a></li><li class="chapter-item expanded "><a href="../chapters/33-畫裡走出的星光.html">第三十三章、畫裡走出的星光</a></li><li class="chapter-item expanded "><a href="../chapters/34-甲蟲之牆的號角.html">第三十四章、甲蟲之牆的號角</a></li><li class="chapter-item expanded "><a href="../chapters/35-沙海深處的微光.html">第三十五章、沙海深處的微光</a></li><li class="chapter-item expanded "><a href="../chapters/36-雙海的來信.html">第三十六章、雙海的來信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間08-紅焰與暗霧.html">幕間：紅焰與暗霧</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">希望</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="第三十章黎明林間的錯步"><a class="header" href="#第三十章黎明林間的錯步">第三十章、黎明林間的錯步</a></h1>
+<h3 id="一西柵的狼嗥"><a class="header" href="#一西柵的狼嗥">一、西柵的狼嗥</a></h3>
+<p>來到夜色鎮的第三個夜晚，窗外連一隻夜梟的叫聲都聽不見。</p>
+<p>北坡石巷安靜得像是沉在井底。道恩家老屋一樓的客廳裡，壁爐燒著幾截曬乾不久的松木柴，橘紅的火光忽明忽暗，映著牆上那三座老胡桃木掛鐘。鐘擺一左一右緩慢擺動，「滴答、滴答」地敲著屋裡乾燥而安穩的節奏。</p>
+<p>瑪莎老姑婆照例早早上了二樓歇息。矮木桌旁，蒂莉·銅線整個人幾乎趴到了黃銅油燈罩旁邊，三層放大鏡片全翻到了鼻樑尖上，嘴裡咬著一根備用銅絲，兩隻小手正小心翼翼地替那台徹底停擺的便攜式地脈測壓箱拆解焦黑的舊線圈。</p>
+<p>桌上散落著幾塊暗黃色的硬蜂蠟、一把還沒洗淨油漬的小鐵刷，還有幾枚拆下來整整齊齊排成一列的黃銅螺帽。自打前晚在鎮務廳醫護偏廂燒毀了放大線圈，這兩天小地精幾乎沒怎麼出門，白天跑去鎮口鐵匠鋪討來兩塊上好蜂蠟，晚上便縮在壁爐邊叮叮噹噹折騰個沒完，連亮銅橘色的雙馬尾尖上都沾了兩片細碎的松木屑。</p>
+<p>「唔——別黏手啊，你這塊頑固的蠟！」蒂莉猛地吸了吸沾了炭灰的鼻尖，用小刮刀壓著一縷熱軟的蜂蠟沿著底板接縫抹過去，結果力氣稍大，一截細銅絲順手彈跳出來，擦著她的護目鏡邊緣劃出一道弧線，「哎呀！又歪了半毫！」</p>
+<p>坐在對面矮凳上的傑森·道恩正拿一塊厚亞麻布細細擦拭短柄重戰錘的錘頸。他連眉皮都沒抬，只隨手把身旁那只磨得發亮的軟牛皮捲包往桌心推了兩寸，啞著嗓子開口：「先壓蠟，等涼透了再鎖螺帽。妳一邊轉螺絲一邊拉線圈，兩邊力道扯著，不歪才怪。」</p>
+<p>蒂莉嘟了嘟嘴，老老實實拿過牛皮捲包裡最細的那把尖嘴黃銅鑷子，重新捏住偏掉的小螺帽，歪頭偷瞧了對面硬漢一眼。火光打在傑森青黑的鬍渣與左眉骨那道淺白狼爪疤上，偏偏那雙手握著粗重鐵錘時穩如鐵錨，前晚挑出毛邊細銅輪時也穩得像拿著繡花針。</p>
+<p>「道恩隊長，我一直忘了問。」蒂莉把螺帽輕輕卡進螺紋，淺天藍色的眼睛在鏡片後面滴溜溜一轉，「鐵爐堡工匠區的年輕學徒練個五六年，手也沒你這麼穩。你那手修鐘錶的絕活，到底是跟哪位大師傅學的？」</p>
+<p>傑森停下擦錘的亞麻布，將重戰錘橫放上膝蓋，沉褐色的眼睛望了壁爐裡躍動的火苗一眼。</p>
+<p>「沒什麼大師傅。」他的聲音依舊硬邦邦、不帶什麼起伏，「九歲之前，我就在這棟屋子後頭的老鐘舖跟我爹打下手，天天負責洗舊齒輪、點軸油。後來二十多年前東邊變了天，陽光林地沒了，舖子也就關門了。」</p>
+<p>客廳裡只剩下木柴輕爆的細碎聲，與三座老掛鐘一聲聲穩穩的走針響。</p>
+<p>蒂莉動作慢了下來，沒有像平時那樣嚷嚷著插嘴，只安靜望著他粗糙佈滿老繭的大手。</p>
+<p>「後來上了船，先在暴風城與庫爾提拉斯的南海船隊跑了十餘年，三年前才轉調賽拉摩的護航艦〈梅蕾女士號〉。」傑森重新舉起亞麻布，擦拭著包鐵圓盾外緣一處新刮出的石痕，語氣平淡得像在說昨晚喝的麥湯，「海上起了大霧，船上那口航海鐘跟抗潮羅盤要是差了一絲，整船人就得撞上暗礁去餵魚。潮氣天天啃黃銅，總不能等靠港才找人修——手不穩，活不到今天。」</p>
+<p>靠在廚房門邊、手裡剛端來一小碟烤乾黑麥麵包片的費秋·道恩停下了腳步。她望著表哥寬厚卻顯得有些孤硬的背脊，把那碟麵包輕輕擱在矮桌沒沾蜂蠟的一角，沒有去接什麼沉重的話頭，只順手替兩人各倒了一小杯溫開水。</p>
+<p>「喏，別盯著銅線連晚飯都忘了。」費秋挨在桌邊坐下，手指無意識輕撥了一下裝著幾枚舊銅幣的小皮袋，低頭湊近蒂莉敞開一半的機匣瞧了一眼，「這下呢，還要多久才能修好？」</p>
+<p>「重繞這組細銅引線哪有那麼快！」蒂莉嘆了口氣，整個人像洩了氣的皮球般趴在桌緣上，兩根橘銅雙馬尾垂到膝頭，「線圈全燒黏成一團焦渣了，我得把銅絲一根一根重新烤軟拉直、逐圈繞緊再封護膠，還得避開這鬼地方潮得要命的霧氣……沒有三四天工夫根本別想重新啟用。氣死我了，東邊逆風小徑那頭的地脈熱度明明一直沒停，我這箱子卻偏偏在這種時候鬧脾氣歇菜！」</p>
+<p>「壞了就先老實歇著。」傑森把擦淨的重戰錘扣回腰側鐵環，「西邊林子這兩夜不消停，我剛從東哨換班回來，奧爾希亞說狼人的腳印已經逼到舊磨坊那條坡道了——」</p>
+<p>他話音還沒落地。</p>
+<p>「噹——！噹——！噹——！噹——！」</p>
+<p>鎮子西頭高高的原木瞭望台上，驟然炸響了一陣急促、淒厲、幾乎撕破整片夜空的銅鐘警訊！</p>
+<p>那絕不是尋常換崗的報時鐘。連敲的急響一下砸過一下，緊接著便傳來西側枯林深處數不清道拖長了尾音的粗啞狼嗥，與木柵欄前守夜人猛然爆發的嘶喊與火銃炸響！</p>
+<p>矮桌旁的燈焰劇烈晃了兩下。</p>
+<p>「來了！」傑森霍地站起身，動作快得連木凳都被帶得往後滑了半尺。他幾乎沒有半點遲疑，一把抓起椅背上的半身板甲往胸前套去，熟練地甩扣拉緊側帶，隨手抄起包鐵圓盾掛上左臂，「這陣子西邊林道的餓狼跟腐屍越聚越多，今夜這是想趁著黑霧壓進木柵！」</p>
+<p>「我、我也去！」蒂莉霍地彈跳起來，一把抓過靠在牆邊那根焊著黃銅星象儀的法杖，手腳並用地把腰帶兩側掛著的四五個巴掌大黃銅小罐扣緊，「我的測壓箱雖然還沒修好，可我白天照你說的防潮法子搓了一批奧術閃光罐！而且木柵頂上凍一排冰坡，那些長毛畜生跑得再快也得摔成滾地葫蘆！」</p>
+<p>她回頭想抱測壓箱，手剛摸上箱提把便被傑森一把按住肩頭。</p>
+<p>「箱子留著，別拖累腿腳。跟緊我，站內側木台，不准跳下柵牆。」傑森扣好最後一道護腕革帶，回頭瞪向剛從椅上起身的費秋，冷硬的眉骨壓得極低，「費秋，妳留在屋裡陪好老姑婆！二樓窗栓剛才檢過了，外頭只要吵起來，把門頂牢！真要鎮務廳那邊傷患多、老藥師人手缺得緊，妳就從內巷繞過去幫著遞繃帶——記住了，絕不准靠近西柵半步！」</p>
+<p>樓梯上隨即響起老姑婆瑪莎輕慢卻一點不顯慌亂的木杖叩地聲：「傑森，快去吧，別讓奧爾希亞她們苦撐。我這老骨頭鎖得住門，小丫頭在我這兒沒事。」</p>
+<p>傑森重重點了一下頭，提盾扛錘大步拉開厚木門，一頭衝進了呼嘯的寒風與漸起的火光之中；蒂莉一邊大喊「道恩隊長你等等我，我的閃光罐還沒上引信蓋呢——」一邊甩著亮銅橘色雙馬尾、抱著星象儀法杖蹦跳著追了出去。</p>
+<p>厚木門「砰」地合上，又落下內栓。</p>
+<p>客廳裡陡然只剩下鐘擺一下下執拗的走聲，以及遠方西柵方向隱隱傳來的火銃砰鳴、鐵刃撞擊與尖銳嚎叫。費秋抬起頭，替扶著欄杆探看下來的瑪莎輕聲報了句平安，親手確認過前後窗栓與地窖木蓋都鎖得嚴嚴實實，便拿起桌角那捲準備好的乾淨亞麻繃帶與備用風燈。</p>
+<p>「老姑婆，我先去內巷鎮務廳後門瞧一眼。」費秋回頭壓低聲音道，「那邊離西柵隔著兩排石屋，我不往外頭跑，幫老藥師燒壺熱水、搭把手就回來。」</p>
+<p>瑪莎站在二樓暗處看了她兩息，只微微點頭：「小心腳下青石滑。路上若撞見不對勁，立刻掉頭回屋。」</p>
+<p>費秋答應一聲，扣緊深青色防雨羊毛斗篷，吹暗半截風燈燈芯，輕手輕腳順著屋後避風的青石內巷朝廣場奔去。</p>
+<p>才轉過老枯榆樹，半邊灰黑的夜空便已被西柵高牆上熊熊燃起的松油火把與炸開的火花照得通紅。費秋隔著兩棟矮石屋的縫隙往西望去，只見火把光影之外隱約竄動著十幾道佝僂撲牆的黑影與腐臭吼聲——那正是這片被詛咒的暮色森林二十多年來盤踞不去的狼人與食屍鬼，與黎明森林那股陰冷怪霧毫無干係。</p>
+<p>下一刻，西柵高處陡然炸開一片刺得人瞇眼的慘白強光，緊接著是泛著寒藍微光的冰霜反影與一記悶沉爆響！</p>
+<p>「咔嚓——轟！」</p>
+<p>遠遠傳來木台上守夜人一陣鼓舞士氣的短促吶喊，夾雜著一道尖細跳腳的小嗓音隨風斷續飄來：「有效啦！……哎喲喂第二個又冒煙啦！」</p>
+<p>西柵那邊打得難解難分，短時間內傑森跟蒂莉顯然誰也脫不開身。費秋收回目光，加快腳步拐進了鎮務廳東側那扇虛掩的木門，穿過前廳，鑽進了氣味濃重的醫護偏廂。</p>
+<p>屋裡昏黃的油燈依舊晃個不停。靠牆兩張木板床上，小湯瑪斯跟威爾依然閉著眼沉睡不醒，胸口急促起伏，眉頭死死鎖成一團。年邁的鎮藥師正手忙腳亂地替另一名從西柵抬下來的輕傷長矛手包紮手臂擦傷，一見費秋進來，彷彿抓到了救星般喊了一聲：「道恩姑娘來得正好！灶上那壺白柳皮水滾透了，幫我端到裡邊去！」</p>
+<p>費秋應聲接手，手腳麻利地幫老藥師遞布、倒水、壓住繃帶打結。然而剛包紮完那名長矛手，東側通往外廊的厚木門卻被人從外頭「砰」地一把撞開！</p>
+<p>「讓開！快搭把手！」</p>
+<p>兩名渾身糊滿黑泥、胸前黑皮甲被荊棘劃出好幾道長口子的年輕守夜人喘著粗氣，用一塊拆下來的門板抬著一名臉色慘青的同袍踉蹌闖進了偏廂。他們剛把門板輕輕放上空著的那張木板床，其中一名年紀較大的斥候便扶著門框劇烈咳了兩聲，滿眼血絲地喊道：「藥師！不是西柵的狼爪傷……這小子是在西南林邊巡哨時栽回來的！」</p>
+<p>費秋端著銅水盆的手頓在了半空。</p>
+<p>她低頭看去——門板上躺著的是個看起來不到二十歲的年輕守夜人。他額角與鬢邊正不斷冒出冰冷黏膩的細汗，薄薄的眼皮底下兩顆眼珠狂躁地左右亂滾，身上黑皮甲雖然沾滿泥漿，卻連一道見血的大傷口也沒有。而就在他急促倒抽涼氣、乾裂的嘴唇微張漏出「……霧太厚……黑樹枝……」那幾句模糊夢囈的當口，一股冰冷得彷彿從樹根底層抽出來、帶著腐朽古樹皮陰腥微酸的氣味，頓時壓過了整間偏廂裡的草藥苦香，絲絲縷縷直鑽進了費秋的鼻腔。</p>
+<p>這已經是第三個了。</p>
+<p>「人呢？跟他一組的提姆呢？」老藥師臉色一白，匆忙拿熱巾按上傷患額頭，抬頭急問，「他們不是兩人一起出去巡西南舊路的嗎？」</p>
+<p>「沒找到！」先前抬門板的老斥候用力抹了一把臉上分不清是冷汗還是泥水的污漬，喘息粗重得像拉破的風箱，「剛才西柵警鐘敲響前沒多久，我們趕到西南小徑坡口的時候，就只看見他一個人趴在草溝邊直打哆嗦！往裡面走了幾十步便是一牆黑漆漆發綠的怪霧，冷得連火把光都照不透，叫了提姆十幾聲都沒半點應答……西邊警鐘又催得緊，隊長他們根本抽不出半個活人帶隊進中心林子去找，我們只好先把這小子扛回來！」</p>
+<p>他狠狠一拳槌在門框上，眼圈通紅：「提姆上個月才領的皮甲，腳程慢、膽子小，要是真陷在那片怪霧裡頭……」</p>
+<p>另一名守夜人拉住了老斥候的手臂：「別在這兒硬撐了，西柵還缺長矛手，咱們先上去報奧爾希亞指揮官！」</p>
+<p>兩人急匆匆衝出偏廂，外頭隱約又炸開一記火銃與奧術閃光罐的沉悶爆響。</p>
+<p>醫護偏廂裡一時又只剩下老藥師低沉無奈的嘆息，與三名昏迷年輕人急促而絕望的喘息聲。費秋蹲在第三張木板床邊，安靜替這名昏迷的斥候解開領口扣環與被泥巴糊硬的寬牛皮腰帶，免得他勒住呼吸。</p>
+<p>她的手指剛順著黃銅腰帶扣的扣舌往下滑，指尖卻突然觸到了一小塊質地柔軟、與粗糙皮甲截然不同的東西。</p>
+<p>費秋眉心微微一動，動作放極輕，小心翼翼地從黃銅扣尖銳的倒鉤縫隙裡，將那小片卡死扯裂的碎布拈了出來，舉到牆上昏黃的油燈底下仔細看了一眼。</p>
+<p>布料只有兩根手指寬窄，邊緣參差撕裂，顯然是慌亂抓拽時勾下來的；然而它的紡織密度極其細膩柔滑，絕對不是夜色鎮鎮民穿的粗麻布，也不是守夜人那種厚重黑毛呢。</p>
+<p>它原本是乾乾淨淨的素白色——布角半邊如今浸染著黏膩詭異的暗綠泥霧，散發著和昏迷斥候身上一模一樣的冷腥腐樹味；而在還沒被泥霧吞沒的那一側布緣上，還工工整整地繡著一線極淡、在燈光下隱隱泛著微溫光澤的細金絲邊。</p>
+<p>費秋捏著那塊小小的白布碎角，一雙碧綠的眼睛微微瞇了起來。</p>
+<p>這不是夜色鎮裡的東西。也不是什麼過路行商會披在暮色森林泥塘裡的布料。有人穿著這樣一件素白鑲淡金邊的旅行斗篷，在這片人人避之唯恐不及的黑林子裡查霧——而且多半是在跟這名斥候擦身拉扯時勾破了衣角。</p>
+<p>她低頭看了一眼床上昏迷不醒的年輕人，又望了一眼門外西柵方向映紅半邊雲層的火光與殺聲。</p>
+<p>奧爾希亞指揮官抽不出人，傑森與蒂莉被西柵的狼人與食屍鬼死死拖住。等天亮西柵喘過氣來，提姆這條剛入隊的小命多半早就徹底滑進夢魘裡頭叫不醒了——而那位素白斗篷的陌生人，說不定也正陷在那片怪霧邊緣。</p>
+<p>費秋將那角素白金線碎布仔仔細細收進掌心、折進貼身內袋裡，緩緩站起身，幫老藥師把溫水盆放到床邊。</p>
+<p>「藥師爺爺，」她平靜開口，「我先回屋替我老姑婆看一眼火爐，待會兒再過來。」</p>
+<p>老藥師頭也沒抬，忙著拿布擦拭小湯瑪斯額上的冷汗：「去吧去吧，走內巷，別看西邊啊！」</p>
+<hr />
+<h3 id="二留字出柵"><a class="header" href="#二留字出柵">二、留字出柵</a></h3>
+<p>費秋一路小跑穿過空無一人的北坡青石巷，推開道恩家厚重的木門時，屋裡依舊暖烘烘地飄著一絲沒散盡的燉湯香味。</p>
+<p>二樓安靜無聲，顯然瑪莎老姑婆還坐在房裡守著門窗。費秋沒有驚動老人家，只放輕腳步走到矮木桌前，借著桌上那盞微微晃動的油燈，飛快從蒂莉那本寫得密密麻麻的隨身草稿堆旁邊，抽過一張還沒沾滿炭灰的空白備用紙角。</p>
+<p>她拿起蒂莉擱在硯邊那截短炭筆，俯下身，一筆一劃寫得清楚端正：</p>
+<p>「西柵打得太緊，鎮務廳剛抬回第三個中霧的斥候，還有一個叫提姆的年輕守夜人掉在西南林邊沒回來；我在斥候腰帶扣上撿到一塊素白鑲淡金邊的布角，林子裡另有外來人也在查霧。我從南柵側角繞去西南林徑外圍，只摸到黎明森林霧邊百步處看一眼情況就立刻撤回，絕不往裡闖。看到字別急著進霧找我，先守好西柵和老姑婆。」</p>
+<p>她在紙角底下畫了一個歪歪扭扭卻看得懂方向的小箭頭，指明西南林徑與一棵標記用的老枯榆樹，隨即穩穩壓進了傑森平日放著的舊油燈銅座底下，確定無論是傑森還是蒂莉一進門就能一眼瞧見。</p>
+<p>轉身快步走進一樓走廊盡頭那間散發著淡淡薰衣草與皂角清香的靠窗小房，費秋沒有開窗，只借著客廳門縫透進來的暗黃餘光飛快整備。</p>
+<p>窗台木板上，百年舊胡桃木齒輪盒依舊安靜躺在那裡；壓在木盒底角旁的那張焦黃羊皮占卜籤露出半邊殘角，墨字在微暗裡只勉強辨得出「迷霧吞沒了破曉……先看清自己腳下的泥」幾個字。</p>
+<p>費秋的目光在那張紙籤上停留了一拍，沒有去碰，便俐落地轉回身檢查起隨身物品。</p>
+<p>雙柄短匕首插在腰後順手的皮鞘裡，輕輕抽動兩下確認刀鋒沒有受潮發澀；貼胸內袋裡藏好剛扯下來的那塊素白金線布角，又塞進了半塊布蕾娜臨別時硬塞給她、硬邦邦卻最能墊胃的鹹味行軍餅與一小包綁著麻繩的火星石。</p>
+<p>最後，她的手停在行囊最內側的格袋上。裡頭穩穩放著兩只用雙層蠟繩紮得極其嚴實、摸上去乾爽滑潤的灰布小袋——那是當初在賽拉摩碼頭上，哈特一聲不吭遞給她的防潮特製煙霧粉。隔著厚布，似乎還能聞見一縷極清冽、讓人頭腦發亮的苦艾與乾松香氣。</p>
+<p>費秋將這兩袋珍貴的藥粉穩穩掛上左腰皮扣最順手的位置，拉好深青色羊毛斗篷的銅搭扣，伸手輕按住右腰那只平時走起路來總是叮噹亂響的小銅幣袋，扯開內裡的軟布襯邊將裡頭的銅板與貝殼卡緊固定，確定奔跑起來不會發出半點多餘聲響。</p>
+<p>她推開一樓房門，對著二樓微暗的廊口極輕地確認了一聲沒有動靜，便輕手輕腳地拉開木門栓，側身滑進了夜色鎮陰冷刺骨的夜風之中。</p>
+<p>西柵方向此刻火光衝天，喊殺聲與奧術閃光罐炸響的悶雷聲正吸引著全鎮八成以上的視線與守夜人。費秋沒有傻到去敲西門，而是貼著石牆陰影一路往南繞行，穿過兩排早就拉下木百葉窗的荒棄倉庫，摸到了夜色鎮東南與南面交界的木柵轉角。</p>
+<p>這裡的尖原木柵欄比西邊矮了半截，松油火把隔得遠，一名靠在哨柱旁打著哈欠、眼睛盯著西方火光方向的年輕火銃手完全沒察覺背後的石堆陰影裡多了一道矮小的影子。</p>
+<p>費秋雙膝微曲，腳尖輕巧一點木垛橫樑，雙手扣住粗木柵欄上方沒有削尖的橫檔，整個人像一隻無聲無息的夜貓般翻身越過柵頂，輕巧地落在柵外鋪滿冷霜與腐葉的泥坡上。落地前她順勢滾卸了半股衝勁，連一片枯葉都沒有驚碎。</p>
+<p>夜色鎮沉悶焦熱的煙火氣息迅速被甩到了身後高高的山丘上。</p>
+<p>前方是一片伸手不見五指、扭曲怪樹密密層層的西南荒坡。這裡離東邊山谷裡隱隱發燙的異樣地脈遠了些，腳下的土路卻黏滑潮濕得厲害。費秋伏低身軀，藉著多年在泰達希爾暗夜古林裡磨出來的夜視本能，迅速認準那條通往暮色森林正中央的舊獵徑。</p>
+<p>她記得清清楚楚——李斯特叮囑過「看好退路」，哈特也在碼頭邊低聲說過「別讓護著妳的人來不及回頭」。</p>
+<p>所以她走得極慢、極穩。每往前潛行約莫二三十步，只要路邊出現粗壯好辨認的枯樹幹，她便會反手抽出左手短匕，用厚實的刀背在樹幹背對夜風的那一側不輕不重地敲刮出一道短短的斜向凹痕，好讓自己退回來的時候，哪怕看不見火光，摸著樹皮也能分清哪邊朝東、哪邊回鎮。</p>
+<p>林子裡沒有狼嗥——這裡的餓狼多半全聚去衝撞夜色鎮西柵了。越往西南走，四周便安靜得越發不尋常。連原本一直棲息在枯枝高處、偶爾會沙啞叫兩聲的黑鴉都銷聲匿跡，只剩下風吹過厚重灰綠苔絲時發出的微細摩擦聲，像是有人在黑暗裡拖著濕漉漉的長袍緩緩走遠。</p>
+<p>費秋右手垂在匕首柄上，腳尖一點一點踩實腐泥，沿著坡地緩慢往下探去。</p>
+<hr />
+<h3 id="三倒捲的冷霧"><a class="header" href="#三倒捲的冷霧">三、倒捲的冷霧</a></h3>
+<p>走過最後一道生滿尖刺荊棘的矮土埂後，氣溫像是被誰狠狠拔掉了爐塞一般，陡然直往下掉。</p>
+<p>剛才在夜色鎮南坡時，風裡還帶著幾分枯燥焦乾的煙土氣與東邊隱隱壓過來的悶熱感；可一旦雙腳跨進這片低窪谷地的外圍，那股熟悉的燥熱壓迫感便陡然消退得一乾二淨，取而代之的，是一種絲絲縷縷順著袖口、領口與靴筒往骨頭縫裡鑽的冰寒。</p>
+<p>濃得令人喉頭發緊、帶著古樹樹皮在暗處腐朽焦爛後的陰腥微酸味，宛如一堵無形濕冷的厚牆，迎面貼上了費秋的臉頰。</p>
+<p>就是這裡了。</p>
+<p>費秋立刻伏低身子，輕手輕腳滑到一棵雙人合抱粗的焦黑枯橡樹根後，只探出半隻耳朵與一雙碧綠的眼睛望向斜下方。</p>
+<p>前方百步開外，是一片地勢明顯低陷下去的環狀古樹谷地——這正是老守夜人口中昔日清靜、如今卻夜夜往外吐著黑霧的黎明森林。高得彷彿能插進低雲裡的巨大枯木將整座谷地圍成了一口深碗，無數根扭曲發黑的古樹盤根錯節地扎在泥沼裡；而在那片連星光都透不進去的黑暗正中央，一道道病態、黏稠、發黑又透著暗綠色的冷霧正悄無聲息地貼著地面向外緩緩淌出，就像一碗熬爛了的冷湯，正順著碗沿一點一點往外溢。</p>
+<p>霧氣比前晚從鎮務廳石階上遠遠望見的時候，至少又往外多漫出了十幾步遠。</p>
+<p>費秋沒有再往前挪動半寸。她屏住呼吸，雙眼順著霧牆邊緣仔細來回逡巡了一遍。很快，就在距離自己五十餘步外、那叢剛被踐踏得七零八落的枯荊棘旁，她的目光頓時定住了。</p>
+<p>濕軟發黑的腐泥上，赫然印著好幾道凌亂不堪、顯然是倉皇逃跑時留下來的厚皮靴印——正是夜色鎮守夜人常穿的那種鐵釘短靴！而且就在泥印旁邊一枝斜刺出來的尖銳黑荊棘上，正飄飄蕩蕩地掛著一縷極細、被露水浸透卻依然泛著素白光澤的織線。</p>
+<p>那位穿白袍的陌生人果然就在霧邊走過。而且另一側的泥溝坡坎上，似乎還殘留著一道拖曳過重物的泥痕，直直滑進了下方黑綠色的霧帶邊緣。</p>
+<p>看清邊界了，泥印還沒乾透，提姆要是摔傷了多半就卡在這段坡溝裡……</p>
+<p>費秋在心底冷靜飛快地盤算了一遍。先貼著霧緣高坡摸過去看一眼那道泥溝裡有沒有人；只要情況有異，哪怕沒找見，她也立刻沿著自己刻了標記的樹幹退回夜色鎮去叫傑森與蒂莉。</p>
+<p>她正欲收緊斗篷、沿著高坡側翼小心繞過去查看那道泥痕，後頸卻毫無徵兆地泛起了一層細密的寒意。</p>
+<p>原本沉在古樹谷地最底部、緩慢貼地流淌的黑綠色濃霧，竟在沒有聽見任何雷響或狂風呼嘯的死寂裡，猛然停頓了一拍。</p>
+<p>下一拍，整片山谷裡凝滯不動的寒風，毫無預兆地倒捲了過來！</p>
+<p>「……糟！」</p>
+<p>費秋連退後兩步的念頭都剛抬起，腳底下便湧起了一股刺骨的冰冷氣浪。那堵發黑發綠、厚實得如墨汁混了爛泥般的陰冷濃霧，像是底下某個看不見的龐然大物猛然吐出一口長氣般，沿著濕滑的斜坡以極快的速度呼嘯漫捲了上來！</p>
+<p>原本清晰可辨的百步霧界、焦黑橡樹根、以及身後她剛才辛辛苦苦用刀背逐一敲出記號的那排退路枯樹——只在數個呼吸之間，便被層層疊疊翻湧而過的濃稠冷霧吞噬得乾乾淨淨！</p>
+<p>連伸直手臂、三尺開外的枯草輪廓都消失在了黏膩冰冷的暗綠霧幕裡。四周頓時安靜得連風聲都變得悶鈍發虛，只剩下水汽凝結在費秋雪白短髮尖端、一滴一滴往下墜落的冰冷觸感。</p>
+<p>她低估了這片古樹谷底深處湧出來的東西有多麼詭譎莫測。當年泰達希爾脊骨堡那個熊怪祭壇上，那枚紫黑骨符不過是被人悄悄埋下的一小片碎屑；而腳下這片林心滲出來的，卻是一整口不知道蓄了多久的深潭冷霧！</p>
+<p>費秋脊背緊貼住身旁潮濕發臭的樹皮，反手雙雙拔出腰後的兩柄短匕首，屏住呼吸不敢大口吸氣，憑著剛才記下的坡度朝右後方的高處試探著挪動步子。</p>
+<p>「喀啦——！」</p>
+<p>左側濃得化不開的黑霧深處，忽地傳來了一聲粗暴撕裂乾枯灌木的巨響！</p>
+<p>費秋腳步一剎，幾乎是本能地將兩柄短匕橫架身前。</p>
+<p>緊接著，一陣極度狂躁、幾乎不像正常野獸喉間能擠出來的粗濁喘息與低吼，正順著腥冷的濕霧迅速逼近。先是爪尖瘋狂抓撓腐爛樹皮的「嗤嗤」刮響，隨後兩對龐大而扭曲的灰黑獸影便猛地撕開了三步外的濃霧，攜著一股令人作嘔的血腥與濕泥腐味朝這邊猛撲過來！</p>
+<p>是狼人——兩頭不知怎麼誤闖進黎明森林濃霧核心、活生生困在了裡頭的暮色森林狼人！</p>
+<p>牠們的雙眼充血腫脹得一片猩紅；乾裂咧開的巨口裡不斷滴落著混濁的白沫，灰黑色的濃密毛皮上沾滿了黑綠色的濕泥與腐朽樹皮的酸臭氣味。其中一頭體型稍大的甚至一邊狂躁地低吼、一邊用力朝自己左側明明空無一物的黑霧空氣狠狠揮爪亂抓——像在濃霧最深處，正有無數只有牠自己看得見的東西在瘋狂撕咬、戲弄著牠早已繃斷的神智！</p>
+<p>和當年泰達希爾那些陷入癲狂、發瘋亂撲的瘤背熊怪一模一樣。這片夢魘濃霧放大了所有活物腦海裡最深層的暴躁與幻覺，把原本就兇殘的暮色森林狼人逼成了連方向與痛覺都顧不上的瘋獸！</p>
+<p>「滾開！」</p>
+<p>費秋低喝一聲，在左前方第一頭狂暴狼人凌空撲落之前，腳尖猛蹬濕泥斜向右側靈活一滑。尖銳灰白的利爪擦著她的羊毛斗篷下襬嘶啦劃開了一道長口子，帶起的冷風刮得她肋骨生疼。她藉著錯身那一拍，右手短匕反手狠狠往上斜挑，鋒利的刀刃精準劃開了那頭狼人粗壯的右前肢腕腱！</p>
+<p>黑紅的熱血噴濺進冷霧裡。那頭狂暴狼人非但沒有畏痛後退，反倒被血氣激發了凶性，發出一聲撕心裂肺的尖厲狂嚎，整個人貼地滾了一圈又旋身轉回頭！</p>
+<p>費秋腳底下原本就踩滿了吸腳的爛泥。就在她剛想借勢拉開距離、轉身避開第一頭狼人的反撲時，腳跟竟一腳滑在了一條藏在厚苔底下濕漉漉的樹根上，身形微微向右踉蹌了半寸！</p>
+<p>死角就在那一線之間暴露了。</p>
+<p>右側濃霧陡然炸開。一直對著虛空亂吼的那頭稍小狼人竟憑著活人的溫熱血氣猛然斜撲了過來，龐大沉重的灰黑身軀快得像一塊從黑霧裡射出來的滾石，蒲扇般生滿鉤爪的前掌直朝費秋頸側橫掃而下！</p>
+<p>費秋脊背一凜，幾乎用盡全力往後仰頭矮身，右手短匕倉促上格——「噹」的一聲刺耳刮響，狼人重爪偏開了她的喉嚨半寸，可另一排倒鉤般鋒利的灰黑趾爪卻避無可避，結結實實地從她的左肩頭斜斜劈了下來！</p>
+<p>厚實的深青色羊毛斗篷連著裡面的亞麻內襯當場被撕得粉碎！火辣辣的劇痛如同一把燒紅的鋸齒鐵刀狠狠拉過肩肉，皮開肉綻間，滾燙的鮮血頓時順著鎖骨與臂彎瘋狂湧了出來。</p>
+<p>「唔——！」</p>
+<p>費秋悶哼失聲，整個人被那股兇悍的巨力帶得重重摔進冰冷的腐泥坑裡！左手短匕當場脫手飛進黑泥深處，腰間另一側第二袋防潮煙霧粉的蠟繩也被餘下的爪鋒順勢劃斷，無聲滑落進了翻湧冷霧的泥草裡。劇痛讓她胸口猛然一抽，原本一直屏住的口鼻再也繃不住，倉促吸氣間，一大口冰冷辛酸、黏膩如腐水般的黑綠色濃霧，直挺挺地嗆進了她的氣管與肺葉最深處！</p>
+<p>咳意像千百根冰針同時扎進胸腔，嗆得她眼前一陣發黑、喉間泛起一股苦得令人作嘔的鐵鏽味。</p>
+<p>更可怕的是那股順著肩口血跡與嗆入肺葉的冷霧、瘋狂鑽進四肢百骸的抽冷寒意。幾乎才撐著右膝想從泥水裡爬起來，費秋的兩條小腿便陡然像灌滿了鉛汁般沉重發軟，差一點又直挺挺栽回爛泥裡。</p>
+<p>而在漆黑翻湧、連自己沾滿泥血的靴尖都幾乎看不清的濃霧四周——</p>
+<p>響起了聲音。</p>
+<p>起先只是乾枯樹枝在寒風裡互相摩擦的沙啞「吱嘎」聲，緊接著，那股聲音竟像是貼著她左耳耳尖後頭只有半寸的地方，慢悠悠、冰冰冷冷地扭曲成了聽得清清楚楚的耳語：</p>
+<p>「……妳還以為自己長大了？」</p>
+<p>「……當初在脊骨堡，也是這樣自以為聰明，伸手去摸不該摸的東西……害塔爾丟了命，還害中尉差點醒不過來……」</p>
+<p>費秋臉色刷地慘白如紙，右手撐住泥地，指縫深深陷進發臭的腐葉裡，牙關咯咯直顫。那些帶著冰渣般的低語層層疊疊，彷彿從四周每一棵枯黑樹幹背後同時滲了出來，一字一句往她腦門裡鑽：</p>
+<p>「……瞧瞧妳現在多孤單啊……丟下李斯特，丟下哈特……留張可笑的紙條，就以為能當個厲害的英雄了？」</p>
+<p>「……這回沒人趕得及替妳擋爪子了……不會有人回頭拉妳了……躺下睡吧，這兒多安靜……」</p>
+<p>左肩的血順著肘彎一滴一滴落進冷泥裡。膝蓋軟得像棉花，肺裡每一次拉風箱般的呼吸都又冷又痛，彷彿有幾根生滿腐苔的黑色細枝正悄無聲息地纏上腳踝，一點一點把她往看不見底的冰涼泥潭底下拖。</p>
+<hr />
+<h3 id="四霧中破曉"><a class="header" href="#四霧中破曉">四、霧中破曉</a></h3>
+<p>兩頭雙眼充血通紅的狂暴狼人已然繞回了她前方不到八步的濃霧裡。</p>
+<p>左邊那頭甩了甩滲血的前腕，發出一聲含混而貪婪的喉鳴；右邊那頭壓低了寬厚的肩背，喉間滾出低沉的「呼嚕」聲，沾滿費秋肩血的灰黑長爪在腐葉上一下下刨著，隨時便會一前一後同時撲上來撕斷她的喉嚨。</p>
+<p>黑暗裡那些冰冷黏膩的低語還在耳廓邊不停地嗡嗡打轉，彷彿只要她鬆開一口氣、順勢閉上眼睡過去，這股透骨的痛楚與寒意就能統統消散乾淨。</p>
+<p>「……閉嘴。」</p>
+<p>費秋狠狠合緊牙關，狠狠一口咬在了自己的舌尖上！</p>
+<p>銳利滾燙的鐵鏽血味轟然在口腔裡炸開，劇痛把那股快要漫過額頂的昏沉迷霧撕開了一道縫隙。</p>
+<p>她劇烈喘息著，沾滿泥血的左手用力隔著撕裂的濕冷衣領，死死攥住了胸口貼肉垂著的那枚銀銅道恩家徽吊墜——堅硬冰冷的金屬稜角深深刻進掌心肉裡，連帶著掌心破皮滲血的刺痛，逼得她咬緊牙關硬生生將那雙發軟的膝蓋撐了起來！</p>
+<p>就在兩頭狂暴狼人同時蹬踏腐泥、低吼著騰空撲出之前，費秋左手鬆開吊墜，反手一把扯下掛在左腰皮扣上的第一只灰布小袋——哈特在賽拉摩碼頭親手紮緊雙層蠟繩的那只防潮煙霧粉袋。</p>
+<p>沒有半分猶豫，她拼盡腰腹力氣，將整只布袋朝前方兩步外的濕泥地上狠狠摔砸過去！</p>
+<p>「啪——呼！」</p>
+<p>外層雙層蠟繩砸開、灰布破裂。即便浸泡在冷得連鐵刃都能結霜的黑綠毒霧裡，這袋由細心獵人層層防潮封妥的藥粉依然乾爽鬆散、辛辣如初！一團極度濃烈厚重、散發著刺鼻苦艾焦氣與乾松樹脂辛香的灰白色煙柱轟然炸開，硬生生在陰冷的黑綠霧幕裡撕開了一道嗆人欲淚的厚煙屏障！</p>
+<p>「嗷嗚——！」</p>
+<p>衝在最前頭的兩頭狂暴狼人嗅覺本就靈敏得驚人，冷不防迎面扎進這團專為干擾追獵調配的烈性苦艾煙裡，頓時被嗆得連連打著響鼻、兩隻前爪胡亂揮抓眼睛，哀嚎著失足翻滾退開了數步，暫時失去了費秋的血氣方位！</p>
+<p>機會只有這幾息！</p>
+<p>費秋左手死死按住仍在淌血的左肩傷口，右手反握著沾血短匕撐開身邊低矮枯枝，咬緊牙關憋著半口冷氣，憑著對地勢高低差的殘存判斷，朝相對偏高、疑似朝東側坡外的方向踉蹌突圍！</p>
+<p>腳下是吸人的爛泥，耳後苦艾煙裡不時爆出兩頭瘋獸瘋狂撞樹與嘶吼的動靜。費秋的視線邊緣已經開始一圈圈發黑打轉，左肩血越流越冷，每踏出一步都像踩在懸崖邊上隨時會翻進深淵裡。</p>
+<p>才跌跌撞撞往坡坎斜側沖出不過二十餘步，她沾滿黑泥的皮靴尖卻突然結結實實地踢到了一截硬中帶軟、似乎還殘留著微弱體溫的東西。</p>
+<p>「唔……冷……」</p>
+<p>一聲極度微弱、幾乎要淹沒在濃霧裡的含糊呻吟，從她腳邊凹陷的泥溝底下漏了出來。</p>
+<p>費秋險些被絆得撲倒在地，連忙用手肘撐住旁邊一塊長滿苔蘚的青石穩住身形，喘著粗氣低頭往泥溝裡望了一眼——</p>
+<p>半截泡在混濁淺泥水裡的黑色守夜人皮甲，以及一張已經被冷霧凍得發青慘白、不過十七八歲的年輕人類臉孔，正斜斜卡在一條扭折得極不自然的枯樹根底下。他的右腳踝明顯高高腫起、扭成了一個令人觸目驚心的歪斜角度，雙眼半闔著幾乎快沉進叫不醒的噩夢深淵裡，可冰冷發抖的右手卻依舊死死攥著半截早已被冷霧撲滅了火苗的殘破木把。</p>
+<p>提姆。那個剛領了黑皮甲沒一個月的年輕守夜人。</p>
+<p>肺葉裡彷彿塞滿了磨人的碎冰碴，費秋張開嘴，只吐出一縷帶著淡淡血腥氣的慘白冷氣。</p>
+<p>她轉過頭望向斜上方那片隱約地勢較高、似乎快要接近霧帶邊緣的荒草斜坡——只要趁現在身後苦艾煙還沒散盡，憑她一個人的腳程，咬牙爬上高坡、拼盡最後一點力氣摸回外頭，還有大半機會能保住這條小命。</p>
+<p>若是回頭拖著一個腳踝折斷、根本走不動路的年輕人，她連半步也扛不動。</p>
+<p>背後二十幾步外的黑暗濃霧裡，驟然響起了急促沉重的爪步踩裂枯枝的「劈啪」聲！兩頭被苦艾煙嗆瘋了的狼人已經繞開了白煙最濃處，狂躁貪婪的粗重喘息與腥臭味正隔著十幾步霧牆飛快逼近！</p>
+<p>費秋低頭看了一眼泥溝裡那個年輕守夜人。那小子嘴唇凍得烏青，在迷迷糊糊的半夢半醒間，竟還在微弱地喃喃著：「……好黑……我要回柵門……」</p>
+<p>一兩息的死寂過去。</p>
+<p>費秋沒有轉身往高坡爬去。</p>
+<p>她單膝狠狠跪進冰冷刺鼻的泥溝邊，趁著右手還握得住刀，飛快扯下自己斗篷裡層尚算乾燥的一截內襟布條，塞進年輕守夜人顫抖的左手裡，用力拍了拍他的臉頰壓低嗓音喝道：「醒醒！握緊布條別閉眼——數著心跳，別睡過去！」</p>
+<p>隨後她咬著牙，忍著左肩撕裂般的劇痛，單手拽住提姆的後領將他往高出泥水半尺的枯樹根背風凹處用力拖推了進去，順手把一叢垂落的枯藤撥下來稍微掩住他的氣味與身形。</p>
+<p>剛做完這一下，左肩崩開的傷口已經把整隻左袖浸透，眼前那層黑影又往中央收窄了兩寸。</p>
+<p>背後不到十步之外，灰黑濃霧猛烈翻湧，一道矮伏著身軀、雙眼赤紅如血的龐大獸影已經從枯樹後猛然竄出，鼻子抽動著，朝泥溝的方向發出了低沉嗜血的咆哮！</p>
+<p>費秋緩緩吐出一口發冷的血氣，連半寸也沒退，反倒撐著地面站直有些搖晃的身體，拖著流血的左肩，主動朝離樹根凹處相反的側前方大步跨出去了兩步。</p>
+<p>她將右手短匕倒握成防禦姿態，左手抖得幾乎拿不穩東西，卻依然從貼胸內袋裡摸出了一塊粗糙發暗的火星石，對準匕首精鋼刀脊的側面，用盡全身最後一點力氣狠狠一刮！</p>
+<p>「錚——嚓！」</p>
+<p>一聲尖銳刺耳的金石炸響驟然刺破了寂靜如死的黑霧，一蓬灼亮得極不尋常的金紅火星在費秋指前迸濺開來，雖然轉眼即逝，卻在伸手不見五指的墨黑霧牆裡亮得彷彿一盞短促的信標！</p>
+<p>「看這裡啊——畜生！」費秋仰起蒼白沾血的小臉，壓著嘶啞透支的嗓音，朝兩頭狼人方向厲喝了一聲，再度揮石刮出一蓬細碎的金紅火星！</p>
+<p>那頭正朝枯藤樹根嗅去的狼人動作驟然一頓。被夢魘放大的狂躁與被火焰驚嚇的獸性同時炸開，牠們根本不再理會泥溝底那道半死不活的小氣息，兩顆猩紅充血的眼球死死釘住了面前那個渾身湧血、還敢發出亮光的白髮少女！</p>
+<p>「吼——！」</p>
+<p>兩頭狂暴狼人前後錯開半個身位，化作兩道攜著惡臭腥風的灰黑狂影，鎖定了費秋，凌空撕裂濃霧朝她正面猛撲過來！</p>
+<p>費秋咬緊碎裂滲血的下唇，右手橫起短匕，雙膝微屈打算藉勢側滾避開第一擊——然而嗆入肺葉的毒霧與失血過多的暈眩偏偏在這最後一拍全數反撲上來！</p>
+<p>右腳靴底剛一蹬地，膝蓋卻像突然斷了筋般軟了半寸，整個人在濕滑的腐泥上失去了重心，重重仰跌進冰冷的泥水裡！</p>
+<p>刺耳的惡風迎面壓落，右邊那頭狼人寬厚腥臭的胸膛與張開滴涎的巨口已然遮蔽了頭頂全部黑暗！一雙鋒利冰冷的爪尖與白森森的獠牙直撲她毫無防備的咽喉，費秋視線早已模糊得連對方毛色都快看不清楚，只剩本能驅使著發抖的右手，將那柄短匕首橫架在胸前喉口前方半尺處——</p>
+<p>獠牙的腥臭熱氣已經吹燙了她的面頰。</p>
+<p>就在此刻——</p>
+<p>頭頂上方那堵厚重、陰冷、彷彿連星光與晨曦都永遠無法穿透的漆黑毒霧，毫無預兆地被人從正面硬生生撕開了一道寬闊的口子！</p>
+<p>沒有沉悶的雷暴，也沒有炸裂耳膜的法術轟鳴。</p>
+<p>一道澄澈得如同破雲初晨、溫潤卻又無比磅礴的金色聖光，竟自高聳漆黑的古樹林隙間筆直劈落而下，像一柄看不見刃口卻無堅不摧的光之巨劍，生生將盤踞在泥溝上空那堵發黑發綠的陰寒霧牆斬成了兩半！</p>
+<p>金光傾瀉而下的那一刻，周遭翻湧的毒霧竟發出如同積雪遇上正午烈陽般的「滋滋」退散聲，層層向後翻捲潰散；那股鑽心徹骨的冷意與貼在耳後聒噪不停的冰冷低語，頃刻間如斷弦般被逼得煙消雲散！</p>
+<p>撲至費秋咽喉不到半尺外的那頭狂暴狼人發出了一聲極度淒厲驚恐的慘叫，胸口重重撞進這道溫熱熾亮的晨曦聖光之中，龐大的灰黑身軀宛如被一堵無形鐵牆迎面砸中般倒飛出去數步，滾進遠處的腐葉黑泥裡抽搐哀嚎；另一頭撲勢剛起，也在這片耀眼純淨的金光面前嚇得夾尾後退、不敢越雷池半步！</p>
+<p>滾燙的血仍在左肩流淌，冰冷的泥水漫過後背。</p>
+<p>費秋鬆開了橫在胸前的短匕，仰躺在漸漸被溫暖金色光暈驅散寒意的濕泥地上，任由那股再也壓不住的漆黑暈眩緩緩湧向雙眼。</p>
+<p>在意識完全陷入黑暗之前，最後停留在她漸暗視線盡頭的，是滿眼破開漫長黑夜、溫暖乾淨得幾乎令人想哭出來的晨曦金光，以及金光邊緣處、一角被林風輕輕拂起、在暗綠殘霧裡顯得無比潔淨、邊緣正繡著極淡金絲線的素白衣襬。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapters/29-塞納里奧的旗幟.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapters/31-費伍德的證人.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapters/29-塞納里奧的旗幟.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapters/31-費伍德的證人.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

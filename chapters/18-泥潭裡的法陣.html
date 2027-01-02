@@ -1,0 +1,371 @@
+<!DOCTYPE HTML>
+<html lang="zh-Hant" class="rust" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>第十八章、泥潭裡的法陣 - 希望</title>
+
+
+        <!-- Custom HTML head -->
+        
+        <meta name="description" content="以艾澤拉斯與泰達希爾為背景的長篇奇幻小說《希望》">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="icon" href="../favicon.svg">
+        <link rel="shortcut icon" href="../favicon.png">
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/general.css">
+        <link rel="stylesheet" href="../css/chrome.css">
+        <link rel="stylesheet" href="../css/print.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../FontAwesome/css/font-awesome.css">
+        <link rel="stylesheet" href="../fonts/fonts.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" href="../highlight.css">
+        <link rel="stylesheet" href="../tomorrow-night.css">
+        <link rel="stylesheet" href="../ayu-highlight.css">
+
+        <!-- Custom theme stylesheets -->
+
+    </head>
+    <body class="sidebar-visible no-js">
+    <div id="body-container">
+        <!-- Provide site root to javascript -->
+        <script>
+            var path_to_root = "../";
+            var default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "ayu" : "rust";
+        </script>
+
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                var theme = localStorage.getItem('mdbook-theme');
+                var sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            var theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            var html = document.querySelector('html');
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            var body = document.querySelector('body');
+            body.classList.remove('no-js')
+            body.classList.add('js');
+        </script>
+
+        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            var body = document.querySelector('body');
+            var sidebar = null;
+            var sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+            }
+            sidebar_toggle.checked = sidebar === 'visible';
+            body.classList.remove('sidebar-visible');
+            body.classList.add("sidebar-" + sidebar);
+        </script>
+
+        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+            <div class="sidebar-scrollbox">
+                <ol class="chapter"><li class="chapter-item expanded affix "><a href="../簡介.html">簡介</a></li><li class="chapter-item expanded affix "><li class="part-title">第一部：泰達希爾的暗影</li><li class="chapter-item expanded "><a href="../chapters/00-序章.html">序章</a></li><li class="chapter-item expanded "><a href="../chapters/01-深夜來信.html">第一章、深夜來信</a></li><li class="chapter-item expanded "><a href="../chapters/02-走出幽影谷.html">第二章、走出幽影谷</a></li><li class="chapter-item expanded "><a href="../chapters/03-多蘭納爾的裂痕.html">第三章、多蘭納爾的裂痕</a></li><li class="chapter-item expanded "><a href="../chapters/04-星風村的餘燼.html">第四章、星風村的餘燼</a></li><li class="chapter-item expanded "><a href="../interludes/幕間01-月井邊的餘燼.html">幕間：月井邊的餘燼</a></li><li class="chapter-item expanded "><a href="../chapters/05-脊骨堡的暗影.html">第五章、脊骨堡的暗影</a></li><li class="chapter-item expanded "><a href="../chapters/06-暗影伏擊與入夢.html">第六章、暗影伏擊與入夢</a></li><li class="chapter-item expanded "><a href="../chapters/07-夢魘與獠牙.html">第七章、夢魘與獠牙</a></li><li class="chapter-item expanded "><a href="../interludes/幕間02-塵泥灣的白花.html">幕間：塵泥灣的白花</a></li><li class="chapter-item expanded "><a href="../chapters/08-達納蘇斯的暗流.html">第八章、達納蘇斯的暗流</a></li><li class="chapter-item expanded "><a href="../chapters/09-風起賽拉摩.html">第九章、風起賽拉摩</a></li><li class="chapter-item expanded "><a href="../interludes/幕間03-焦土與金星.html">幕間：焦土與金星</a></li><li class="chapter-item expanded affix "><li class="part-title">第二部：塵泥與暗潮</li><li class="chapter-item expanded "><a href="../chapters/10-迷霧長橋.html">第十章、迷霧長橋</a></li><li class="chapter-item expanded "><a href="../chapters/11-亞米薩蘭的吊墜.html">第十一章、亞米薩蘭的吊墜</a></li><li class="chapter-item expanded "><a href="../chapters/12-古樹與巨劍.html">第十二章、古樹與巨劍</a></li><li class="chapter-item expanded "><a href="../chapters/13-梣谷的羽信.html">第十三章、梣谷的羽信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間04-木鳥與碎骨.html">幕間：木鳥與碎骨</a></li><li class="chapter-item expanded "><a href="../chapters/14-石爪與荒原.html">第十四章、石爪與荒原</a></li><li class="chapter-item expanded "><a href="../interludes/幕間05-費伍德的灰.html">幕間：費伍德的灰</a></li><li class="chapter-item expanded "><a href="../chapters/15-樹蔭旅店的灰燼.html">第十五章、樹蔭旅店的灰燼</a></li><li class="chapter-item expanded "><a href="../chapters/16-白塔與白花.html">第十六章、白塔與白花</a></li><li class="chapter-item expanded "><a href="../chapters/17-狂潮與懷錶.html">第十七章、狂潮與懷錶</a></li><li class="chapter-item expanded "><a href="../chapters/18-泥潭裡的法陣.html" class="active">第十八章、泥潭裡的法陣</a></li><li class="chapter-item expanded "><a href="../chapters/19-蕨牆村的迷霧.html">第十九章、蕨牆村的迷霧</a></li><li class="chapter-item expanded "><a href="../chapters/20-真偽時光盤.html">第二十章、真偽時光盤</a></li><li class="chapter-item expanded "><a href="../chapters/21-黑龍與餘焰.html">第二十一章、黑龍與餘焰</a></li><li class="chapter-item expanded "><a href="../chapters/22-潮分東西.html">第二十二章、潮分東西</a></li><li class="chapter-item expanded "><a href="../interludes/幕間06-雙海與黃沙.html">幕間：雙海與黃沙</a></li><li class="chapter-item expanded affix "><li class="part-title">第三部：流沙與蟲牆</li><li class="chapter-item expanded "><a href="../chapters/23-鹽湖與火箭.html">第二十三章、鹽湖與火箭</a></li><li class="chapter-item expanded "><a href="../chapters/24-鐵爐與暗月.html">第二十四章、鐵爐與暗月</a></li><li class="chapter-item expanded "><a href="../chapters/25-沙海與灰角.html">第二十五章、沙海與灰角</a></li><li class="chapter-item expanded "><a href="../chapters/26-流沙的迴響.html">第二十六章、流沙的迴響</a></li><li class="chapter-item expanded "><a href="../chapters/27-夜色鎮的空房.html">第二十七章、夜色鎮的空房</a></li><li class="chapter-item expanded "><a href="../chapters/28-環形山的晨光.html">第二十八章、環形山的晨光</a></li><li class="chapter-item expanded "><a href="../interludes/幕間07-燈火與晨光.html">幕間：燈火與晨光</a></li><li class="chapter-item expanded "><a href="../chapters/29-塞納里奧的旗幟.html">第二十九章、塞納里奧的旗幟</a></li><li class="chapter-item expanded "><a href="../chapters/30-黎明林間的錯步.html">第三十章、黎明林間的錯步</a></li><li class="chapter-item expanded "><a href="../chapters/31-費伍德的證人.html">第三十一章、費伍德的證人</a></li><li class="chapter-item expanded "><a href="../chapters/32-暮光與低語.html">第三十二章、暮光與低語</a></li><li class="chapter-item expanded "><a href="../chapters/33-畫裡走出的星光.html">第三十三章、畫裡走出的星光</a></li><li class="chapter-item expanded "><a href="../chapters/34-甲蟲之牆的號角.html">第三十四章、甲蟲之牆的號角</a></li><li class="chapter-item expanded "><a href="../chapters/35-沙海深處的微光.html">第三十五章、沙海深處的微光</a></li><li class="chapter-item expanded "><a href="../chapters/36-雙海的來信.html">第三十六章、雙海的來信</a></li><li class="chapter-item expanded "><a href="../interludes/幕間08-紅焰與暗霧.html">幕間：紅焰與暗霧</a></li></ol>
+            </div>
+            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <!-- Track and set sidebar scroll position -->
+        <script>
+            var sidebarScrollbox = document.querySelector('#sidebar .sidebar-scrollbox');
+            sidebarScrollbox.addEventListener('click', function(e) {
+                if (e.target.tagName === 'A') {
+                    sessionStorage.setItem('sidebar-scroll', sidebarScrollbox.scrollTop);
+                }
+            }, { passive: true });
+            var sidebarScrollTop = sessionStorage.getItem('sidebar-scroll');
+            sessionStorage.removeItem('sidebar-scroll');
+            if (sidebarScrollTop) {
+                // preserve sidebar scroll position when navigating via links within sidebar
+                sidebarScrollbox.scrollTop = sidebarScrollTop;
+            } else {
+                // scroll sidebar to current active section when navigating via "next/previous chapter" buttons
+                var activeSection = document.querySelector('#sidebar .active');
+                if (activeSection) {
+                    activeSection.scrollIntoView({ block: 'center' });
+                }
+            }
+        </script>
+
+        <div id="page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                                <div id="menu-bar-hover-placeholder"></div>
+                <div id="menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
+                            <i class="fa fa-bars"></i>
+                        </label>
+                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
+                            <i class="fa fa-paint-brush"></i>
+                        </button>
+                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        </ul>
+                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">希望</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <i id="print-button" class="fa fa-print"></i>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="search-wrapper" class="hidden">
+                    <form id="searchbar-outer" class="searchbar-outer">
+                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                    </form>
+                    <div id="searchresults-outer" class="searchresults-outer hidden">
+                        <div id="searchresults-header" class="searchresults-header"></div>
+                        <ul id="searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="content" class="content">
+                    <main>
+                        <h1 id="第十八章泥潭裡的法陣"><a class="header" href="#第十八章泥潭裡的法陣">第十八章、泥潭裡的法陣</a></h1>
+<h3 id="一西門茶棚的舊銀管"><a class="header" href="#一西門茶棚的舊銀管">一、西門茶棚的舊銀管</a></h3>
+<p>日頭偏西，港口鐘樓將敲四響，賽拉摩西門外的海風還帶著一點曬熱石板後的餘溫。</p>
+<p>妮芙瑞迪爾·星落提早抵達了城牆拐角那座搭著破帆布的舊茶棚，肩上多了一個裝滿防潮箭袋與備用繃帶的輕囊，腰間掛著剛從城防廳抄錄出來、標滿水路暗溝與流沙記號的南泥潭水文圖。</p>
+<p>不出她所料，那個自稱「熱心過客」的人類男人早就窩在棚子最裡頭那張缺角方桌旁了。</p>
+<p>洛倫·韋斯換了件乾燥的素色襯衣，外頭卻依舊固執地罩著那件肩口被暗影箭撕裂的墨綠修身長外袍——裂口處被人用粗黑麻線歪歪扭扭縫了十幾針，勉強收攏在繃帶外。為了避開纏著布條的左虎口，換衣時他已把儀式短匕的暗鞘改繫進了右側寬袖，此刻右手正百無聊賴地在指尖翻轉一枚舊銀幣，手邊擱著那根鑲有暗銀箍的細杖，以及一只塞著蠟栓、裡頭裝有鎖芯紫黑灰燼的小銀管。</p>
+<p>見妮芙瑞迪爾停在棚口，洛倫把銀幣穩穩接回掌心，指尖順手端起桌上那碗早已放涼的粗茶抿了一口，整張俊美卻顯得有些蒼白的臉頓時皺成一團：</p>
+<p>「噢，聖光在上……這家茶棚煮出來的究竟是茶葉，還是刷完馬廄鍋底的泥湯？達拉然隨便一間二流酒館拿這種貨色端上桌，第二天招牌就會被憤怒的學徒炸上天。」</p>
+<p>「你現在是在沼澤邊緣，不是在紫羅蘭城邦的沙龍裡。」妮芙瑞迪爾在對面的長條凳邊坐下，順手將攤捲整齊的水文圖壓在桌角，沒有多看他一眼，「維姆斯隊長的看管切結辦妥了？」</p>
+<p>「一式兩份，印泥都還黏手呢。」洛倫拿右手食指輕敲兩下桌面的小銀管，狹長深灰近綠的眼睛半彎起來，透著三分沒正經的笑意，「薩繆爾指揮官臨走前大概恨不得在切結書背面再蓋十個『准予當場格殺』的紅印——不過話說回來，他應該也想不到，連泰達希爾下來的大人物都站在妳這邊。」</p>
+<p>妮芙瑞迪爾沒有接他試探的話鋒，只是從茶棚伙計剛端上來的木托盤裡取了一只粗陶杯與一壺清水。落座以來一直繃著的脊背筆直得像在王庭赴宴，她下意識從袖口抽出一方乾淨的素白小帕，仔仔細細擦淨了杯沿一圈根本不存在的灰塵，這才倒水輕啜了兩口。</p>
+<p>「星落小姐。」洛倫托著下巴，目光落在那方疊得四四方方的素白手帕上，忍俊不禁地壓低聲音，「妳平日在塵泥沼澤啃乾糧的時候，是不是也要先在爛泥巴上鋪一塊銀月城刺繡餐巾？」</p>
+<p>「閉嘴，韋斯先生。」妮芙瑞迪爾放下陶杯，藍色的目光涼得像冬晨霜水，「趁現在還能安穩坐著，把你身上這點少爺毛病收起來。」</p>
+<p>話音剛落，西門長堤方向傳來了沉穩的靴聲。</p>
+<p>李斯特·影歌背著那根繫有兩片不凋銀綠嫩葉的舊木杖當先步入茶棚，身後跟著沉默寡言的哈特·疾風、緊貼他腳邊的銀灰夜刃豹凱拉，以及整個人像腳底生了風似的費秋·道恩。</p>
+<p>「星落二小姐！洛倫先生！」費秋一屁股坐到妮芙瑞迪爾旁側的木凳上，雪白短髮被海風吹得亂翹，雙眼亮得像藏了兩顆綠寶石，壓也壓不住嘴角的笑意，「你們絕對猜不到我們剛才在西南邊那個狂潮灣遇見誰了！」</p>
+<p>洛倫饒有興致地挑起右眉：「總不會是薩繆爾指揮官光著腳在礁石上抓螃蟹吧？」</p>
+<p>「比那厲害一百倍！」費秋得意洋洋地揚起下巴，「先是遇見一個戴破草帽的釣魚怪大叔，後來中尉跟一個寬肩大塊頭比釣魚，結果那大塊頭竟然是我人類曾祖母姊姊的後代——我們姓同一個道恩！他叫傑森，是護送〈梅蕾女士號〉的大護航隊長，等交接完船務還會去城防廳打聽我們呢！」</p>
+<p>原本對一切都顯得興致缺缺的洛倫聞言微微一怔，目光先在費秋和李斯特之間來回轉了一圈，隨即極輕地笑了一聲：「先在城防廳替星落小姐擋槍，轉個身連隨行的白髮小盜賊都能在沙洲上撿回一個遠房護航隊長表哥——這趟賽拉摩的風水可真是熱鬧得不講道理。」</p>
+<p>「少廢話，路程不等人。」李斯特簡短制止了閒聊，將視線落在桌角那張南泥潭水文圖上，「塔貝薩的小屋在沼澤多深處？」</p>
+<p>妮芙瑞迪爾起身展平地圖，指尖點向城西南一塊標著暗褐色交叉斜線的湖澤區域：「沿著廢棄木橋往西南切入沼澤腹地，繞開巨龍沼澤北緣那些冒著硫磺氣的泥坑，腳程快的話，天黑前能趕到那座乾土丘。不過那條捷徑平日少有人走，瘴氣重，毒蛇與沼澤鱷魚都不少。」</p>
+<p>「那就走捷徑。」李斯特看了看漸漸西斜的日頭，「我們沒有多餘的時間耗在外圍大路上。」</p>
+<p>哈特沒多說什麼，只彎腰替凱拉檢查了一遍頸圈皮扣，順手把幾袋新分裝好的乾燥松香煙霧粉別回腰帶暗扣上。五人一豹迎著日頭西斜後漸涼的海風，離開西側白石長堤，一頭扎進了潮濕昏暗的塵泥沼澤。</p>
+<p>踏上僅容兩人並行的狹窄木板棧道後，四周原本明亮的海灣景色很快便被一人多高的枯黃香蒲與糾結垂落的灰綠苔藤吞沒。腐敗水草與淤泥的味道重新撲面而來，每一步踩在吸飽水分的爛木條上，都會發出「滋滋」的沉悶擠壓聲。</p>
+<p>妮芙瑞迪爾刻意放慢了半步，始終將洛倫·韋斯鎖在自己前方三步的視線死角之外。</p>
+<p>走在她斜前方的墨綠背影看上去依舊優雅從容，哪怕靴筒沾滿黑泥，脊背仍挺得筆直；唯獨他衣領繃帶外偶爾傳來極輕的摩擦聲，提醒著旁人那道暗影傷口還沒癒合。可隨著眾人越往西南深入，他袖袋裡那只裝著鎖芯灰燼的小銀管，卻每隔一段距離便滲出一絲極冷、極細微的暗影波動。</p>
+<p>那股氣息並不像普通法師的奧術冰涼，反而帶著一種令精靈血脈本能反胃的陰暗刺感。</p>
+<p>兩年多前的細雨聲，毫無徵兆地在妮芙瑞迪爾耳畔重新響起——銀月城南郊半塌的尖塔下，被煙塵燻黑的紅金長袍、掌心散發幽綠冷光的魔力晶石，以及三妹瑟蕾貢抬起頭時，那雙徹底蛻變為碧綠、冷冽而陌生的眼睛。</p>
+<p>她握著反曲長弓弓臂的五指收緊了一分。</p>
+<p>「韋斯先生。」清冷的聲音穿過沼澤濕冷的靜謐，直直落在前方男人的背上，「既然達拉然已經給了你正統的空間與奧術傳承，你為什麼非得去碰那種會啃噬理智的暗影與邪法？以為自己真的能比死在燃燒軍團手裡的人更聰明嗎？」</p>
+<p>前方走著的洛倫腳步頓住了。</p>
+<p>這回他沒有立刻回過頭來吐出輕佻的俏皮話。隔著潮濕霧氣，那道略顯削瘦的墨綠身影緩緩側過半張臉，狹長深灰近綠的眼睛迎上她毫不退讓的冷冽視線，眼底平日裡慣常掛著的三分玩笑，竟安靜得像退潮後的寒潭。</p>
+<p>「達拉然陷落那晚，星落小姐，我那幾位穿著紫袍、一輩子堅守『純潔奧術』的導師就站在尖塔高台上。」洛倫的嗓音難得失去了幾分輕快，低平得像一陣貼著腐葉掠過的冷風，「他們閉著眼睛背誦古書上的禁令，連燃燒軍團的術士是怎麼撬開結界都不敢看上一眼——結果呢？整座城連同他們引以為傲的純潔，一夜之間全被燒成了灰。」</p>
+<p>他微頓了半拍，右手輕輕拍了拍腰間暗銀細杖的箍環，唇角才重新勾起一抹極淡、略帶嘲諷的弧度：「妳大概在東邊見過把靈魂賣給綠石頭或惡魔的瘋子，才會把所有沾著暗影的東西都當成瘟疫。但對我而言，刀本身沒有善惡。差別只在於——握著刀柄的那雙手，究竟是刀的主人，還是趴在地上啃骨頭的奴隸。」</p>
+<p>說罷，他不等妮芙瑞迪爾開口反駁，轉回身繼續朝前踏上被泥苔覆蓋的棧道。</p>
+<p>妮芙瑞迪爾站在原地靜默片刻，冷冽的藍眼睛盯著他外袍肩口那排歪斜的黑縫線，沒有再追問下去。她只是緩緩吐出一口濕涼的水氣，邁步跟上——手卻仍自然垂在距箭羽不到半寸的位置。</p>
+<hr />
+<h3 id="二反噬的契約"><a class="header" href="#二反噬的契約">二、反噬的契約</a></h3>
+<p>往西南推進了一個多小時，沼澤裡的天光漸漸壓低下來，空氣裡開始混進一絲淡淡的硫磺焦臭味。</p>
+<p>穿過最後一片枯黃蘆葦灘時，妮芙瑞迪爾抬眼望去，遠方東南側厚重的灰色水霧背後，已隱約露出幾座尖利如龍牙般矗立在黑泥之間的玄武岩焦峰——那便是連賽拉摩老獵人都很少孤身靠近的巨龍沼澤北緣。</p>
+<p>「慢著。」</p>
+<p>走在隊側的哈特忽然猛地抬起左拳，身旁的夜刃豹凱拉幾乎在同一刻伏低了身軀，左耳尖帶著細微舊缺口的雙耳緊貼腦後，喉嚨底壓出一聲低沉滾動的重警告！</p>
+<p>與此同時，走在前方的洛倫右手猛地按住外袍袖袋，臉色驟然沉了下來：「……這條捷徑有人搶先下了網。銀管裡那點灰燼正在發涼。」</p>
+<p>「散開！」李斯特低喝一聲，左手舊木杖頓地、右手反拔彎月刃，整個人已經穩步跨至陣前護住泥道入口。</p>
+<p>他的警告才剛吐出口，前方不到二十五步的灰白霧牆裡，驟然亮起了兩團刺鼻的紫綠火光！</p>
+<p>「嘶——嗷！」</p>
+<p>兩聲扭曲尖利、絕非凡間野獸能發出的兇殘嘶吼劈開沼澤濃霧。緊接著，兩頭通體覆滿赤黑鱗甲、脊椎聳立著猙獰骨刺、周身翻湧著墨綠邪能煙氣的邪能地獄犬猛然撲出泥叢！牠們沒有尋常眼睛，卻憑著嗅探魔法與生靈血氣的恐怖本能，如兩道貼地飛竄的暗紅箭影直撲隊伍中段；霧牆背後緊接著竄出三名手持鋸齒短刀的暮光黑袍衛士，以及兩名高舉紫骨法杖、口中飛速誦讀詭異音節的暮光縛魂術士！</p>
+<p>對方半句多餘的喝問或警告也沒有，一出手就是死局。</p>
+<p>「搶高處！」</p>
+<p>妮芙瑞迪爾腳尖在濕滑的木板邊緣猛然一蹬，奎爾多雷遊俠特有的輕盈步法讓她在半空靈活擰身，幾個起落便踏上泥道東側一株枯死巨型沼澤柏的橫枝，反手抽出背上反曲長弓，搭箭拉滿！</p>
+<p>居高臨下的視野讓整個泥潭死角一覽無遺。她冷靜鎖定了霧邊那名正在凝結暗影火球的左側術士，呼吸壓平，鬆指放弦——</p>
+<p>「錚！」</p>
+<p>雪白海鳥箭破開濕霧，精鋼箭簇不偏不倚擦著那名術士的太陽穴釘進後側臉頰骨緣，生生打斷了整道即將成形的詛咒吟唱！那術士發出半聲慘嚎翻身滾進蘆葦叢，尚未穩住身形，妮芙瑞迪爾的第二支白羽箭已經緊咬而至，俐落洞穿了另一名衛士企圖拋出的火油陶罐！</p>
+<p>而在泥道正下方，哈特展現出與高枝狙擊手截然不同的地面獵人節奏。</p>
+<p>「左邊交給我！」年輕獵人冷聲拋出一把早已預埋好倒鉤鐵索的防潮絆索，精準套住了衝在最前頭那名黑袍衛士的腳踝，緊接著反手連放兩箭沉重的重羽箭——箭勢不如妮芙瑞迪爾那樣追求極致遠程穿點，卻又兇又狠地直接射穿對方膝彎韌帶，硬生生把一名狂奔的衛士釘跪在泥漿裡！</p>
+<p>「嗚——」</p>
+<p>哈特吹響掛在領口皮繩上的舊風紋骨哨。清冽短促的哨音刺透戰局，銀灰色的凱拉化作一道低矮閃電繞開側面毒水窪，張口撲咬住了企圖從側翼繞過泥潭偷襲李斯特後腰的第二名衛士喉腕！與此同時，費秋也接住了哈特順手拋來的乾燥松香煙霧粉，反手往泥面重重一砸——「噗」地騰起的刺鼻白霧遮蔽了第三名衛士的視線，雪白短髮的少女如一條遊魚般鑽進白煙，雙匕首一錯一劃，乾淨俐落地切斷了對方的持刀腕筋！</p>
+<p>戰陣正中央，李斯特手持舊木杖往前一掃——杖首那兩片不凋的諾達希爾銀綠嫩葉驟然綻出一圈柔和澄淨的淡綠微光，硬生生將主施法術士灑出的暗紫詛咒波紋攔腰震散，右手彎月刃隨即借勢橫劈，將撲來的一名衛士連刀帶盾逼退數步！</p>
+<p>然而真正最棘手的危機，卻緊接著轟然壓了過來。</p>
+<p>那兩頭專擅獵殺施法者與干擾法術脈絡的邪能地獄犬，竟硬生生繞開了李斯特正面揮出的月刃弧光，貼著泥道邊緣的積水疾馳而過——牠們那對長滿尖刺的巨顎直取帶傷、站在泥道最顯眼處的洛倫，以及洛倫身後正是妮芙瑞迪爾棲身的那株枯柏樹幹！</p>
+<p>高枝上的妮芙瑞迪爾瞳孔一縮，幾乎立刻想調轉箭鋒救援，卻發現距離太近、角度被另一側冒出的暗影障壁死角遮去大半，一時間來不及連發壓住兩頭撲近的惡犬！</p>
+<p>「韋斯！躲開——！」她忍不住冷喝出聲。</p>
+<p>底下站著的男人連腳步都沒往後退半寸。</p>
+<p>在妮芙瑞迪爾居高臨下的視線裡，她原以為這名滿身暗影氣息、被達拉然除名的流浪術士，在命懸一線的當口一定會失控汲取邪能，或者狼狽地召出某種扭曲的惡魔來替自己擋刀。</p>
+<p>可是他沒有。</p>
+<p>一隻惡魔也沒出現。</p>
+<p>面對兩頭幾乎撲到鼻尖、腥臭涎水四濺的邪能地獄犬，負傷的洛倫臉上卻冷靜得近乎可怕。他微側開半步避過正鋒，那雙深灰近綠的眼睛清明銳利，不見半點血精靈魔癮發作時那種狂熱失控的混沌。</p>
+<p>右側寬袖極輕一振——那柄刻滿銀細拆解符文的儀式短匕無聲滑入掌心。</p>
+<p>在惡犬騰空撲至、利齒距咽喉不到兩步的生死夾縫裡，洛倫冷笑了一聲：「拿連主從錨點都沒封死的殘缺契約來咬我？」</p>
+<p>他貼著最前頭那頭地獄犬的獠牙險險側身，手腕疾劃兩道淡銀弧光！「錚、錚！」兩道宛如琴弦崩斷的脆響壓過咆哮，硬生生挑斷了第一頭地獄犬後頸與主術士之間的紫黑契約線。然而第二頭惡犬卻已從死角貼身咬來，負傷失衡的洛倫根本來不及回手再斬第二刀！</p>
+<p>千鈞一髮之際，李斯特手中舊木杖猛然頓地，數條粗韌濕藤破開泥漿死死纏住第二頭惡犬後腿，硬生生將牠扯歪半尺；高枝上妮芙瑞迪爾的白羽箭緊接著貫穿惡犬頸側弱點！</p>
+<p>洛倫趁這口喘息強行以右手將短匕刺向虛空反撥那道斷線——「回頭。」反噬的暗影震波順著匕身猛衝進經脈，震得他胸口一悶、踉蹌退後半步，唇角竟溢出一線殷紅血絲；但那頭剛被截斷控制的地獄犬已猛然急煞掉頭，化作怒火中燒的黑紅殘影筆直反撲向暮光主術士！</p>
+<p>「該死——！」</p>
+<p>暮光主術士臉色大變，剛企圖揮杖撤斷召喚陣，妮芙瑞迪爾懸在高枝上的反曲長弓早已穩穩補上了最後一擊！</p>
+<p>「咻——篤！」</p>
+<p>雪白海鳥箭擦過兩頭反噬惡犬激起的腥風，精準釘穿了那名主術士握杖的右腕！失去了施法節點的控制，撲上前的地獄犬怒吼著撕碎自家主人的黑袍與喉嚨，連同遭李斯特藤蔓死死絞殺的另一頭惡犬，在失去法力供養的紫綠煙霧裡哀鳴著崩解回虛空！</p>
+<p>剩下那名中箭滾在蘆葦叢裡的副術士與幾名殘敵見狀徹底失了魂，還沒來得及丟下兵器往巨龍沼澤深處逃竄，便被哈特的追魂重羽箭與李斯特揮出的月刃一併截斷退路，轉眼間全數制伏或殲滅。</p>
+<p>不過片刻工夫，這場來勢洶洶的截殺伏擊竟戛然而止。</p>
+<p>泥道上漸漸恢復了沼澤特有的死寂，只剩下白煙慢慢貼著積水散開，以及幾縷尚未徹底消散的硫磺焦味。</p>
+<p>妮芙瑞迪爾足尖輕點枯枝，無聲躍回濕軟的泥地。她收好長弓走向洛倫——原以為會在對方眼中看到劫後餘生的狂喜、或動用暗影力量後的亢奮扭曲，當這個男人抬袖抹去唇角血跡、緩緩將刻滿符文的短匕首滑回右袖暗鞘時，那雙手已重新穩得不見半點發抖，外袍縫線卻又崩開了兩針，暗紅血跡緩緩洇濕布面。</p>
+<p>洛倫低頭看了一眼自己滲血的肩口，似乎想擠出一個像平常一樣漫不經心的笑，開口卻只發出一聲輕啞的嘆息：「……好吧，這下真得找塔貝薩要兩針像樣的細線了。」</p>
+<p>妮芙瑞迪爾就這麼站在他面前兩步遠的地方，安靜地盯了他片刻。</p>
+<p>這是從〈樹蔭旅店〉初見以來，她頭一次在靠近這個男人時，沒有下意識將手指按回背後的白羽箭尾。</p>
+<p>「走吧。」她沒有多說任何評價，只是率先轉身邁開腳步，目光越過前方漸暗的蘆葦叢，指向南方低矮土丘上隱約透出的一點微弱暖橘燈火，「塔貝薩的木屋就在前頭了。」</p>
+<hr />
+<h3 id="三泥潭深處的水鏡"><a class="header" href="#三泥潭深處的水鏡">三、泥潭深處的水鏡</a></h3>
+<p>穿過一片插滿枯瘦木樁的深泥灘，天色總算徹底擦黑前，一棟歪斜卻意外結實的木石小屋總算從濕冷霧氣裡露出了輪廓。</p>
+<p>小屋建在塵泥沼澤中央偏南一塊難得乾燥的微隆土丘上，屋頂石煙囪裡冒著一縷細細的柴煙，外圍一圈看似簡陋的朽木柵欄上，每隔三步便極隱蔽地刻著一道散發極淡藍光的奧術警戒符文。遠離人煙、濕氣刺骨，簡直是全卡林多最討厭訪客的法師才會挑中的落腳地——也是洛倫·韋斯離開達拉然後，唯一會主動登門敲門的地方。</p>
+<p>沒等洛倫用右手去叩那扇漆皮剝落的厚橡木門，門板「砰」地一聲從裡頭被人踹開了一條大縫。</p>
+<p>一名頭髮花白得像炸開的蒲公英、穿著打滿補丁的深紫法師舊袍、鼻子架著一副隨時會滑落下來的小圓眼鏡的老婦人探出半張皺巴巴的臉。這位獨居泥潭多年的高階女法師塔貝薩只往院外掃了一眼，臉頓時拉得比沼澤裡的黑鱔魚還長：</p>
+<p>「洛倫·韋斯！你這混帳小子前天晚上才說去北邊看看熱鬧，今天就把一整片森林的長耳朵精靈、一頭能吞了我家菜園的大銀貓，外加半身新鮮的暮光臭味全都打包扛到老娘家門口？！」</p>
+<p>「晚上好，親愛的塔貝薩女士。」洛倫站在門階下，右手優雅地按住胸口欠了欠身，滲血的外袍多少削弱了點他的貴族架勢，「順帶一提，我還替您帶了幾個絕對懂得欣賞安靜的客人——外加一撮剛從巴爾莫丹鐵匣鎖芯上刮下來的『好東西』。」</p>
+<p>「滾進院子再說，別站在那兒放冷風！」塔貝薩瞪了他一眼，嘴裡罵得兇狠，手底下卻「啪」地拋出一個微溫的小白瓷藥罐，精準砸進洛倫伸出的右手掌心裡，「拿我上個月新熬的紫蘚生肌膏抹上！再敢讓達拉然那幫瞎眼長老知道我收留你這個傷兵，我就把你變成泥潭裡的胖青蛙。」</p>
+<p>她的目光隨即越過洛倫，冷硬地掃過費秋與沉默的哈特，最後猛地定格在李斯特背上那根舊木杖杖首——那兩片在昏暗夜霧裡依舊泛著不凋生機的銀綠嫩葉，讓這位見多識廣的老牌人類法師罕見地愣了兩息。</p>
+<p>她收斂起方才炸毛般的毒舌，雙手微攏，對李斯特極鄭重地頷首致意：洛倫適時側身補上一句簡短引見：「這位是北方來的李斯特·影歌中尉。」塔貝薩收斂方才炸毛般的毒舌，雙手微攏鄭重頷首：「……海加爾山一別，居然還能再聞見諾達希爾的古木味兒。進屋暖暖吧，中尉。」</p>
+<p>「有勞女士。」李斯特微微回禮，交代哈特讓凱拉安靜守在屋前乾燥的石階旁戒備，其餘人隨塔貝薩繞進屋側那座半露天的石磚小院。</p>
+<p>院子正中央凹陷處築著一座直徑約莫四尺的古老花崗岩奧術淨化盆，四周對稱排列著四座刻滿藍色穩定符文的低矮鐵火盆。塔貝薩一邊嘴裡碎念著「老了老了，天天給年輕人擦屁股」，一邊挽起紫袍袖口，熟練地從屋裡拎出一桶清冽井水倒入石盆，開始細心核對四角的奧術符石。</p>
+<p>洛倫沒急著擠進去添亂，只是找了院牆邊一只乾燥的舊木箱坐下，牙齒咬住瓷罐木塞「啵」地拔開，右手食指挖出一抹清涼辛辣的藥膏，準備處理外袍崩線底下重新滲血的繃帶。左虎口還包著布，單手掀開縫線衣領多少有些狼狽，扯動皮肉時讓他眉心輕蹙了一下。</p>
+<p>腳邊的碎石忽然傳來極輕的沙沙聲。</p>
+<p>洛倫抬起頭，見那名剛才一路上都與自己保持三步距離、彷彿多看一眼就會染上暗影穢氣的奎爾多雷女遊俠，竟不知何時靜靜站到了木箱旁。</p>
+<p>妮芙瑞迪爾沒有多說廢話，直接將一卷摺得方正潔淨的乾麻布，以及一只剛裝滿溫熱白開水的粗陶杯，一併輕輕放在木箱空出的另一側。杯沿乾淨得毫無灰塵——大概是她倒水時，順手又拿帕子細細擦過一圈。</p>
+<p>「別讓血腥味留在外衣上。」她的聲音依舊清冷平穩，目光落向他滲紅的衣肩，「晚點進沼澤深處可能還會撞見沼澤鱷魚。另外……剛才枯樹底下那兩頭惡犬，多謝你攔住了。」</p>
+<p>說完這句極簡短、卻毫無敷衍意味的話，她便乾脆地收回手，準備轉身走回石盆旁協助塔貝薩。</p>
+<p>坐在木箱上的洛倫，整個人卻奇異地僵在了原地。</p>
+<p>他平常在達拉然沙龍、賽拉摩城防廳乃至死士暗箭面前，腦袋裡隨時隨地都備著一籮筐刻薄機鋒與華麗修辭；可這一刻，看著木箱上那方擦得毫無雜質的溫水杯與那道正轉過半身的銀白馬尾背影，這個一向舌燦蓮花的韋斯家才子張了張嘴，滿肚子漂亮話竟像突然被施了沉默咒似的，硬生生全卡死在了喉頭裡。</p>
+<p>兩息過去，他只略顯生硬、毫無平日優雅餘韻地從鼻腔裡擠出一句乾巴巴的低語：</p>
+<p>「……嗯。謝了。」</p>
+<p>妮芙瑞迪爾腳步極輕地頓了一拍，側過半張臉瞥見他難得有些不知所措的模樣，唇角極淡地彎了一彎，隨即沒再多說，安靜回到了李斯特與費秋身旁。</p>
+<p>洛倫摸了摸鼻尖，低頭一口氣將那杯溫水喝了半乾，心裡莫名覺得，泥潭夜裡的風好像也沒剛才那麼冷了。</p>
+<hr />
+<p>入夜後，沼澤四周徹底沉進了一片漆黑之中，只有偶爾從遠方水窪傳來一兩聲低沉的蛙鳴與鱷魚甩尾的水聲。</p>
+<p>塔貝薩站定在花崗岩水鏡石盆北側，雙手抬起，念出一串簡短凝鍊的奧術咒文——「呼、呼、呼、呼！」四角四座鐵火盆同時燃起了清冽無煙的淡藍色秘法火焰，將整座小院照得亮如清晝。</p>
+<p>「來吧，臭小子。」塔貝薩朝洛倫揚了揚下巴，「把你偷刮來的東西倒進去。我替你壓住底層的反追蹤波紋，你負責剝開暮光那層髒殼。」</p>
+<p>「遵命。」</p>
+<p>洛倫起身走至石盆南緣，臉上那點散漫笑意徹底收斂乾淨。他將小銀管抵在石盆邊緣，用右手穩穩旋開蠟栓、傾斜管口——一小撮細如煙塵、散發著令人壓抑之紫黑微光的殘留灰燼，隨即輕飄飄地灑落進平靜透明的井水中央。</p>
+<p>轉眼間，原本澄澈如鏡的盆面彷彿被滴進了一尾活毒蛇，暗紫色的細煙在水底瘋狂鑽竄，發出令人牙酸的「滋滋」腐蝕聲，連四角穩定的淡藍火盆都跟著劇烈搖晃起來！</p>
+<p>「護好心神。」洛倫低喝一聲，右掌按上石盆粗糙邊緣，一縷極精細、冷冽如銀針般的暗影控制絲線順著指尖穩穩探入水中，硬生生將那團狂亂躁動的紫煙層層釘住、剝開外殼；對面的塔貝薩同時抬手壓下淡藍奧術屏障，將所有可能外洩的腥臭餘波死死鎖在盆內。</p>
+<p>水鏡中心翻湧的紫霧漸漸散開，浮現出第一段極其模糊、彷彿隔著結霜的冰面與洶湧水波般的晃動殘影——</p>
+<p>那裡並不是眾人原先提防的蕨牆村粗木柵寨，也不是成片黃土荒原。畫面裡浮現出一片鹹水蘆葦瘋長、浪沫不斷拍打的陰暗海岸礁岩，岩坡高處孤零零聳立著一座牆體崩塌去一半的古老石造瞭望塔。</p>
+<p>「那是……」站在石盆東側的妮芙瑞迪爾瞳孔微微一收，壓低聲音辨認出那個熟悉的輪廓，「是沼澤北岸的失落哨塔。我巡邏經過那一帶時遠遠見過——塔身後頭有一條藏在漲潮蘆葦背後的暗礁洞窟！」</p>
+<p>話音還沒落下，水鏡中的畫面便被另一股更沉重的波動猛然攪碎，緊接著拼出了第二段搖曳不定的短暫光影——</p>
+<p>那是一間陰濕滴水的石窟內壁。幾支昏暗的火把搖晃在粗糙岩壁上，中央凸起的一塊漆黑祭岩上，靜靜壓著一枚巴掌大小、邊緣刻滿細密甲蟲與巨龍紋路的青銅圓盤；盤面中心流淌著幾粒極微弱的金色沙芒，此刻卻正被一圈圈紫黑色的暮光符文緩慢纏繞侵蝕。</p>
+<p>「就是那東西！」費秋倒抽了一口冷氣，手指緊扣腰側匕首柄，「矮人挖出來的青銅盤子真的在他們手裡！」</p>
+<p>還沒等眾人看清盤面周遭更多的字跡，第三段殘影隨著水鏡劇烈震顫倉促掠過——</p>
+<p>就在暗礁石窟火光跳動的邊緣角落，三名並非身穿黑袍、反而頂著風霜站立在暮光教徒身側的人類武裝漢子，驟然闖進了晃動的鏡面裡！其中為首那名獨眼軍官半側著肩，褪色且沾滿海鹽漬痕的戰袍肩鎧上，清晰無比地繡著一枚被泥污半掩的綠金船錨徽記——那是舊庫爾提拉斯海軍的制式軍服！</p>
+<p>幾乎就在那枚徽記閃過的那一刻，水鏡對岸彷彿有某道兇惡的反制符紋陡然察覺到了窺視，一股冰冷刺耳的紫光自水面深處猛然反炸上來！</p>
+<p>「退後！」洛倫與塔貝薩同時喝了一聲，雙雙撤手收力！</p>
+<p>「喀啦——！」</p>
+<p>整只花崗岩水鏡發出一聲沉悶脆響，盆內清水轟然炸成漫天冰涼細霧，重重濺濕了石磚地面；四角四座鐵火盆的藍火「噗」地同時熄滅，院子裡驟然暗回微弱的油燈昏光。</p>
+<p>「好狠的反噬網……」塔貝薩甩了甩微麻的右手，臉色難得凝重下來，抬眼看向面色平靜的李斯特，「難怪暮光這群老鼠算得這麼準，連巴爾莫丹的押運時間和假蹄印都能弄得滴水不漏——他們在賽拉摩內部，怕是早就勾搭上了那些不滿珍娜大人和平協議、對部落恨之入骨的戴林舊部逃兵。」</p>
+<p>「里瑟中尉和那六個弟兄，十有八九就被扣在失落哨塔背後的暗礁洞窟裡。」妮芙瑞迪爾緊抿著唇，迅速在南泥潭水文圖的北岸位置劃上一道凌厲的炭筆圈。</p>
+<p>沒有半點耽擱，塔貝薩快步返屋取出一張窄長羊皮，蘸著秘法銀墨飛快寫下「奧術淨化盆查驗見證」數行短字，並按下自己私人的藍色高塔火漆印章，乾脆俐落地塞進李斯特手裡：「拿著吧。賽拉摩那個暴躁的薩繆爾要是不肯認我們這幫法師和流浪術士，好歹還得認老娘這個印。」</p>
+<p>李斯特接過尚帶餘溫的羊皮封緘，鄭重收入防水油布：「這份人情，北邊記下了。」</p>
+<p>「少說漂亮話，別把命丟在北邊爛泥裡就行。」塔貝薩不耐煩地擺了擺手，指尖已摸向腰間一隻刻著傳訊符紋的小銀鈴，「薩繆爾這會兒多半不在廳裡，紙本你們帶身上作憑證；我再順手往法師塔與城防留守官兩頭各傳一道秘法口信，免得你們死在北邊石窟裡連個接應的人都沒有。還有你——」她朝洛倫重重哼了一聲，「記得把那罐藥膏帶上，再讓老娘看見你這副快散架的德行，下次直接關門放水元素轟人。」</p>
+<p>五人快步推開刻著藍光的歪斜木柵，領回安靜伏在石階旁的凱拉，重新踏上濕冷漆黑的泥土埂。</p>
+<p>然而洛倫才剛邁出五步，走在隊首的凱拉忽然發出一聲低促不安的鼻音，整頭大貓猛地停住了腳步，朝西北方漆黑無邊的沼澤天空仰起頭顱。</p>
+<p>眾人順著牠的視線齊齊抬眼望去。</p>
+<p>遠方低垂濃厚的夜霧地平線底下——在距離賽拉摩西門並不算遠、筆直通往沼澤中段與蕨牆村交界線的方向——正不知何時亮起了一長串刺眼而密集的橘紅色微光。即便隔著好幾里濕霧與蘆葦海，隱約也能想像得出數十支行軍火把在黑夜裡連成的殺氣長龍。</p>
+<p>夜風吹過泥潭枯草，帶來一陣極沉悶、幾乎要貼著水面滾過來的遠方馬蹄震顫。</p>
+<p>洛倫緩緩將空掉的小銀管收回袖袋，右手拎起那根鑲暗銀的細杖，輕輕在濕潤地面敲了一下，俊美蒼白的臉上再次浮現出那抹清醒又略帶冷峭的淡笑：</p>
+<p>「看來薩繆爾指揮官給咱們的那四十八小時，連一半都用不完了。」</p>
+<p>李斯特沒有多言，握緊背後綴著銀綠嫩葉的舊木杖，對著北岸漆黑迷霧的方向低聲下令：</p>
+<p>「走吧，搶在兩軍撞上之前。」</p>
+<p>五道身影連同一頭銀灰夜刃豹，就此迎著西北方愈發刺眼的遠處火光，無聲沒入了塵泥沼澤深沉的夜霧之中。</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../chapters/17-狂潮與懷錶.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <i class="fa fa-angle-left"></i>
+                            </a>
+
+                            <a rel="next prefetch" href="../chapters/19-蕨牆村的迷霧.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <i class="fa fa-angle-right"></i>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../chapters/17-狂潮與懷錶.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <i class="fa fa-angle-left"></i>
+                    </a>
+
+                    <a rel="next prefetch" href="../chapters/19-蕨牆村的迷霧.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <i class="fa fa-angle-right"></i>
+                    </a>
+            </nav>
+
+        </div>
+
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr.min.js"></script>
+        <script src="../mark.min.js"></script>
+        <script src="../searcher.js"></script>
+
+        <script src="../clipboard.min.js"></script>
+        <script src="../highlight.js"></script>
+        <script src="../book.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+    </div>
+    </body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "book_title": "希望",
+  "author": "Lstron0412",
+  "commit": "1cb524f",
+  "updated_at": "2027-01-02",
+  "updated_at_iso": "2027-01-02T03:03:23Z",
+  "chapter_count": 45,
+  "latest_chapter_title": "幕間：紅焰與暗霧",
+  "latest_chapter_part": "第三部：流沙與蟲牆",
+  "latest_part_filename": "hope-part3.epub",
+  "latest_part_epub_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-part3.epub?v=1cb524f",
+  "latest_part_cover_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/covers/hope-part3.png?v=1cb524f",
+  "full_filename": "hope-full.epub",
+  "full_epub_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-full.epub?v=1cb524f",
+  "volumes": [
+    {
+      "id": "full",
+      "title": "希望（全書合訂版）",
+      "subtitle": "第一部～第三部・收錄至幕間：紅焰與暗霧",
+      "filename": "hope-full.epub",
+      "cover_filename": "hope-full.png",
+      "url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-full.epub?v=1cb524f",
+      "cover_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/covers/hope-full.png?v=1cb524f",
+      "chapters": 45,
+      "size_kb": 702
+    },
+    {
+      "id": "part1",
+      "title": "希望・第一部：泰達希爾的暗影",
+      "subtitle": "序章 ～ 幕間：焦土與金星・共 13 篇",
+      "filename": "hope-part1.epub",
+      "cover_filename": "hope-part1.png",
+      "url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-part1.epub?v=1cb524f",
+      "cover_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/covers/hope-part1.png?v=1cb524f",
+      "chapters": 13,
+      "size_kb": 280
+    },
+    {
+      "id": "part2",
+      "title": "希望・第二部：塵泥與暗潮",
+      "subtitle": "第十章 ～ 幕間：雙海與黃沙・共 16 篇",
+      "filename": "hope-part2.epub",
+      "cover_filename": "hope-part2.png",
+      "url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-part2.epub?v=1cb524f",
+      "cover_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/covers/hope-part2.png?v=1cb524f",
+      "chapters": 16,
+      "size_kb": 374
+    },
+    {
+      "id": "part3",
+      "title": "希望・第三部：流沙與蟲牆",
+      "subtitle": "第二十三章 ～ 幕間：紅焰與暗霧・共 16 篇",
+      "filename": "hope-part3.epub",
+      "cover_filename": "hope-part3.png",
+      "url": "https://lstron0412.github.io/Novel_Hope_Book/epub/hope-part3.epub?v=1cb524f",
+      "cover_url": "https://lstron0412.github.io/Novel_Hope_Book/epub/covers/hope-part3.png?v=1cb524f",
+      "chapters": 16,
+      "size_kb": 432
+    }
+  ]
+}
